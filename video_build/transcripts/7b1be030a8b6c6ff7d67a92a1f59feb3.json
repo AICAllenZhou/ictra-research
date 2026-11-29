@@ -1,0 +1,342 @@
+{
+ "file": "7b1be030a8b6c6ff7d67a92a1f59feb3.mp4",
+ "duration": 27.144125,
+ "text": "We then evaluated the system on 29 completely unseen patients. Before accessing the recordings, we publicly registered our predictions and locked the testing procedures. The model detected 77% of convulsive seizures with 0.23 false alarms per day. That's higher than the 0.04 we saw during testing, which shows why independent testing matters. We also found that detecting non-convulsive seizures remains an important challenge.",
+ "words": [
+  {
+   "w": "We",
+   "s": 0.0,
+   "e": 0.36
+  },
+  {
+   "w": "then",
+   "s": 0.36,
+   "e": 0.52
+  },
+  {
+   "w": "evaluated",
+   "s": 0.52,
+   "e": 0.86
+  },
+  {
+   "w": "the",
+   "s": 0.86,
+   "e": 1.1
+  },
+  {
+   "w": "system",
+   "s": 1.1,
+   "e": 1.48
+  },
+  {
+   "w": "on",
+   "s": 1.48,
+   "e": 1.78
+  },
+  {
+   "w": "29",
+   "s": 1.78,
+   "e": 2.24
+  },
+  {
+   "w": "completely",
+   "s": 2.24,
+   "e": 2.66
+  },
+  {
+   "w": "unseen",
+   "s": 2.66,
+   "e": 3.0
+  },
+  {
+   "w": "patients.",
+   "s": 3.0,
+   "e": 3.58
+  },
+  {
+   "w": "Before",
+   "s": 4.0,
+   "e": 4.34
+  },
+  {
+   "w": "accessing",
+   "s": 4.34,
+   "e": 4.64
+  },
+  {
+   "w": "the",
+   "s": 4.64,
+   "e": 4.82
+  },
+  {
+   "w": "recordings,",
+   "s": 4.82,
+   "e": 5.24
+  },
+  {
+   "w": "we",
+   "s": 5.86,
+   "e": 5.94
+  },
+  {
+   "w": "publicly",
+   "s": 5.94,
+   "e": 6.48
+  },
+  {
+   "w": "registered",
+   "s": 6.48,
+   "e": 7.08
+  },
+  {
+   "w": "our",
+   "s": 7.08,
+   "e": 7.34
+  },
+  {
+   "w": "predictions",
+   "s": 7.34,
+   "e": 7.8
+  },
+  {
+   "w": "and",
+   "s": 7.8,
+   "e": 8.3
+  },
+  {
+   "w": "locked",
+   "s": 8.3,
+   "e": 8.48
+  },
+  {
+   "w": "the",
+   "s": 8.48,
+   "e": 8.66
+  },
+  {
+   "w": "testing",
+   "s": 8.66,
+   "e": 8.9
+  },
+  {
+   "w": "procedures.",
+   "s": 8.9,
+   "e": 9.42
+  },
+  {
+   "w": "The",
+   "s": 10.52,
+   "e": 10.8
+  },
+  {
+   "w": "model",
+   "s": 10.8,
+   "e": 11.04
+  },
+  {
+   "w": "detected",
+   "s": 11.04,
+   "e": 11.38
+  },
+  {
+   "w": "77",
+   "s": 11.38,
+   "e": 11.9
+  },
+  {
+   "w": "%",
+   "s": 11.9,
+   "e": 12.34
+  },
+  {
+   "w": "of",
+   "s": 12.34,
+   "e": 12.5
+  },
+  {
+   "w": "convulsive",
+   "s": 12.5,
+   "e": 12.94
+  },
+  {
+   "w": "seizures",
+   "s": 12.94,
+   "e": 13.36
+  },
+  {
+   "w": "with",
+   "s": 13.36,
+   "e": 13.84
+  },
+  {
+   "w": "0",
+   "s": 13.84,
+   "e": 14.12
+  },
+  {
+   "w": ".23",
+   "s": 14.12,
+   "e": 14.68
+  },
+  {
+   "w": "false",
+   "s": 14.68,
+   "e": 14.98
+  },
+  {
+   "w": "alarms",
+   "s": 14.98,
+   "e": 15.28
+  },
+  {
+   "w": "per",
+   "s": 15.28,
+   "e": 15.58
+  },
+  {
+   "w": "day.",
+   "s": 15.58,
+   "e": 15.82
+  },
+  {
+   "w": "That's",
+   "s": 16.48,
+   "e": 16.84
+  },
+  {
+   "w": "higher",
+   "s": 16.84,
+   "e": 17.0
+  },
+  {
+   "w": "than",
+   "s": 17.0,
+   "e": 17.16
+  },
+  {
+   "w": "the",
+   "s": 17.16,
+   "e": 17.28
+  },
+  {
+   "w": "0",
+   "s": 17.28,
+   "e": 17.48
+  },
+  {
+   "w": ".04",
+   "s": 17.48,
+   "e": 17.94
+  },
+  {
+   "w": "we",
+   "s": 17.94,
+   "e": 18.26
+  },
+  {
+   "w": "saw",
+   "s": 18.26,
+   "e": 18.44
+  },
+  {
+   "w": "during",
+   "s": 18.44,
+   "e": 18.62
+  },
+  {
+   "w": "testing,",
+   "s": 18.62,
+   "e": 19.04
+  },
+  {
+   "w": "which",
+   "s": 19.28,
+   "e": 19.52
+  },
+  {
+   "w": "shows",
+   "s": 19.52,
+   "e": 19.74
+  },
+  {
+   "w": "why",
+   "s": 19.74,
+   "e": 20.0
+  },
+  {
+   "w": "independent",
+   "s": 20.0,
+   "e": 20.36
+  },
+  {
+   "w": "testing",
+   "s": 20.36,
+   "e": 20.84
+  },
+  {
+   "w": "matters.",
+   "s": 20.84,
+   "e": 21.38
+  },
+  {
+   "w": "We",
+   "s": 22.24,
+   "e": 22.52
+  },
+  {
+   "w": "also",
+   "s": 22.52,
+   "e": 22.76
+  },
+  {
+   "w": "found",
+   "s": 22.76,
+   "e": 22.96
+  },
+  {
+   "w": "that",
+   "s": 22.96,
+   "e": 23.1
+  },
+  {
+   "w": "detecting",
+   "s": 23.1,
+   "e": 23.52
+  },
+  {
+   "w": "non",
+   "s": 23.52,
+   "e": 23.74
+  },
+  {
+   "w": "-convulsive",
+   "s": 23.74,
+   "e": 24.06
+  },
+  {
+   "w": "seizures",
+   "s": 24.06,
+   "e": 24.52
+  },
+  {
+   "w": "remains",
+   "s": 24.52,
+   "e": 24.88
+  },
+  {
+   "w": "an",
+   "s": 24.88,
+   "e": 25.04
+  },
+  {
+   "w": "important",
+   "s": 25.04,
+   "e": 25.34
+  },
+  {
+   "w": "challenge.",
+   "s": 25.34,
+   "e": 25.84
+  }
+ ]
+}

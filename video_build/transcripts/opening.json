@@ -1,0 +1,122 @@
+{
+ "file": "opening.mp4",
+ "duration": 10.7093125,
+ "text": "Hello, we're Istra. My name is Sippany, I'm Helena, I'm Karina, and I'm Constance, and together we built an epileptic seizure detection wearable.",
+ "words": [
+  {
+   "w": "Hello,",
+   "s": 0.0,
+   "e": 0.7
+  },
+  {
+   "w": "we're",
+   "s": 1.18,
+   "e": 1.48
+  },
+  {
+   "w": "Istra.",
+   "s": 1.48,
+   "e": 1.92
+  },
+  {
+   "w": "My",
+   "s": 2.86,
+   "e": 3.1
+  },
+  {
+   "w": "name",
+   "s": 3.1,
+   "e": 3.24
+  },
+  {
+   "w": "is",
+   "s": 3.24,
+   "e": 3.4
+  },
+  {
+   "w": "Sippany,",
+   "s": 3.4,
+   "e": 3.68
+  },
+  {
+   "w": "I'm",
+   "s": 3.96,
+   "e": 4.26
+  },
+  {
+   "w": "Helena,",
+   "s": 4.26,
+   "e": 4.52
+  },
+  {
+   "w": "I'm",
+   "s": 5.06,
+   "e": 5.2
+  },
+  {
+   "w": "Karina,",
+   "s": 5.2,
+   "e": 5.52
+  },
+  {
+   "w": "and",
+   "s": 5.74,
+   "e": 5.82
+  },
+  {
+   "w": "I'm",
+   "s": 5.82,
+   "e": 6.1
+  },
+  {
+   "w": "Constance,",
+   "s": 6.1,
+   "e": 6.64
+  },
+  {
+   "w": "and",
+   "s": 6.7,
+   "e": 6.88
+  },
+  {
+   "w": "together",
+   "s": 6.88,
+   "e": 7.14
+  },
+  {
+   "w": "we",
+   "s": 7.14,
+   "e": 7.5
+  },
+  {
+   "w": "built",
+   "s": 7.5,
+   "e": 7.76
+  },
+  {
+   "w": "an",
+   "s": 7.76,
+   "e": 7.94
+  },
+  {
+   "w": "epileptic",
+   "s": 7.94,
+   "e": 8.54
+  },
+  {
+   "w": "seizure",
+   "s": 8.54,
+   "e": 8.88
+  },
+  {
+   "w": "detection",
+   "s": 8.88,
+   "e": 9.5
+  },
+  {
+   "w": "wearable.",
+   "s": 9.5,
+   "e": 9.84
+  }
+ ]
+}

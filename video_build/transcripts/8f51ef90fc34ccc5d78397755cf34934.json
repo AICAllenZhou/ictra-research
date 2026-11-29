@@ -1,0 +1,287 @@
+{
+ "file": "8f51ef90fc34ccc5d78397755cf34934.mp4",
+ "duration": 20.9211875,
+ "text": "One thing we learned was that more information isn't always better. During convulsions, for example, movement data can interfere with cardiac recordings, and wrist-based devices may struggle to recognize seizures without visible movement. That made it important to test how the signals were together, rather than just assuming each additional sensor would improve the model.",
+ "words": [
+  {
+   "w": "One",
+   "s": 0.94,
+   "e": 1.46
+  },
+  {
+   "w": "thing",
+   "s": 1.46,
+   "e": 1.6
+  },
+  {
+   "w": "we",
+   "s": 1.6,
+   "e": 1.74
+  },
+  {
+   "w": "learned",
+   "s": 1.74,
+   "e": 1.92
+  },
+  {
+   "w": "was",
+   "s": 1.92,
+   "e": 2.14
+  },
+  {
+   "w": "that",
+   "s": 2.14,
+   "e": 2.3
+  },
+  {
+   "w": "more",
+   "s": 2.3,
+   "e": 2.5
+  },
+  {
+   "w": "information",
+   "s": 2.5,
+   "e": 2.92
+  },
+  {
+   "w": "isn't",
+   "s": 2.92,
+   "e": 3.36
+  },
+  {
+   "w": "always",
+   "s": 3.36,
+   "e": 3.52
+  },
+  {
+   "w": "better.",
+   "s": 3.52,
+   "e": 3.82
+  },
+  {
+   "w": "During",
+   "s": 4.28,
+   "e": 4.46
+  },
+  {
+   "w": "convulsions,",
+   "s": 4.46,
+   "e": 4.98
+  },
+  {
+   "w": "for",
+   "s": 5.08,
+   "e": 5.16
+  },
+  {
+   "w": "example,",
+   "s": 5.16,
+   "e": 5.56
+  },
+  {
+   "w": "movement",
+   "s": 6.16,
+   "e": 6.3
+  },
+  {
+   "w": "data",
+   "s": 6.3,
+   "e": 6.58
+  },
+  {
+   "w": "can",
+   "s": 6.58,
+   "e": 6.82
+  },
+  {
+   "w": "interfere",
+   "s": 6.82,
+   "e": 7.26
+  },
+  {
+   "w": "with",
+   "s": 7.26,
+   "e": 7.5
+  },
+  {
+   "w": "cardiac",
+   "s": 7.5,
+   "e": 7.82
+  },
+  {
+   "w": "recordings,",
+   "s": 7.82,
+   "e": 8.34
+  },
+  {
+   "w": "and",
+   "s": 8.74,
+   "e": 8.96
+  },
+  {
+   "w": "wrist",
+   "s": 8.96,
+   "e": 9.14
+  },
+  {
+   "w": "-based",
+   "s": 9.14,
+   "e": 9.34
+  },
+  {
+   "w": "devices",
+   "s": 9.34,
+   "e": 9.86
+  },
+  {
+   "w": "may",
+   "s": 9.86,
+   "e": 10.18
+  },
+  {
+   "w": "struggle",
+   "s": 10.18,
+   "e": 10.44
+  },
+  {
+   "w": "to",
+   "s": 10.44,
+   "e": 10.72
+  },
+  {
+   "w": "recognize",
+   "s": 10.72,
+   "e": 11.32
+  },
+  {
+   "w": "seizures",
+   "s": 11.32,
+   "e": 11.72
+  },
+  {
+   "w": "without",
+   "s": 11.72,
+   "e": 12.16
+  },
+  {
+   "w": "visible",
+   "s": 12.16,
+   "e": 12.52
+  },
+  {
+   "w": "movement.",
+   "s": 12.52,
+   "e": 12.98
+  },
+  {
+   "w": "That",
+   "s": 13.54,
+   "e": 13.76
+  },
+  {
+   "w": "made",
+   "s": 13.76,
+   "e": 13.9
+  },
+  {
+   "w": "it",
+   "s": 13.9,
+   "e": 14.02
+  },
+  {
+   "w": "important",
+   "s": 14.02,
+   "e": 14.28
+  },
+  {
+   "w": "to",
+   "s": 14.28,
+   "e": 14.58
+  },
+  {
+   "w": "test",
+   "s": 14.58,
+   "e": 14.78
+  },
+  {
+   "w": "how",
+   "s": 14.78,
+   "e": 15.14
+  },
+  {
+   "w": "the",
+   "s": 15.14,
+   "e": 15.3
+  },
+  {
+   "w": "signals",
+   "s": 15.3,
+   "e": 15.54
+  },
+  {
+   "w": "were",
+   "s": 15.54,
+   "e": 15.76
+  },
+  {
+   "w": "together,",
+   "s": 15.76,
+   "e": 16.14
+  },
+  {
+   "w": "rather",
+   "s": 16.46,
+   "e": 16.72
+  },
+  {
+   "w": "than",
+   "s": 16.72,
+   "e": 16.92
+  },
+  {
+   "w": "just",
+   "s": 16.92,
+   "e": 17.06
+  },
+  {
+   "w": "assuming",
+   "s": 17.06,
+   "e": 17.4
+  },
+  {
+   "w": "each",
+   "s": 17.4,
+   "e": 17.7
+  },
+  {
+   "w": "additional",
+   "s": 17.7,
+   "e": 18.16
+  },
+  {
+   "w": "sensor",
+   "s": 18.16,
+   "e": 18.48
+  },
+  {
+   "w": "would",
+   "s": 18.48,
+   "e": 18.68
+  },
+  {
+   "w": "improve",
+   "s": 18.68,
+   "e": 18.94
+  },
+  {
+   "w": "the",
+   "s": 18.94,
+   "e": 19.12
+  },
+  {
+   "w": "model.",
+   "s": 19.12,
+   "e": 19.34
+  }
+ ]
+}

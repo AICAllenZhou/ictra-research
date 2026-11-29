@@ -1,0 +1,217 @@
+{
+ "file": "498fe7ca4f19129df631cc8eb9c5b95f.mp4",
+ "duration": 17.4135,
+ "text": "We use an Arduino, a commercial signal acquisition board, and clinical electrodes. We develop the firmware and software connecting these components along with the procedure to test the signal pathway. The hardware demonstrates acquisition, while our detection results come from a separate",
+ "words": [
+  {
+   "w": "We",
+   "s": 0.0,
+   "e": 1.02
+  },
+  {
+   "w": "use",
+   "s": 1.02,
+   "e": 1.2
+  },
+  {
+   "w": "an",
+   "s": 1.2,
+   "e": 1.36
+  },
+  {
+   "w": "Arduino,",
+   "s": 1.36,
+   "e": 1.6
+  },
+  {
+   "w": "a",
+   "s": 2.06,
+   "e": 2.22
+  },
+  {
+   "w": "commercial",
+   "s": 2.22,
+   "e": 2.36
+  },
+  {
+   "w": "signal",
+   "s": 2.36,
+   "e": 2.74
+  },
+  {
+   "w": "acquisition",
+   "s": 2.74,
+   "e": 3.4
+  },
+  {
+   "w": "board,",
+   "s": 3.4,
+   "e": 3.76
+  },
+  {
+   "w": "and",
+   "s": 3.96,
+   "e": 4.04
+  },
+  {
+   "w": "clinical",
+   "s": 4.04,
+   "e": 4.4
+  },
+  {
+   "w": "electrodes.",
+   "s": 4.4,
+   "e": 4.86
+  },
+  {
+   "w": "We",
+   "s": 5.52,
+   "e": 5.7
+  },
+  {
+   "w": "develop",
+   "s": 5.7,
+   "e": 5.98
+  },
+  {
+   "w": "the",
+   "s": 5.98,
+   "e": 6.26
+  },
+  {
+   "w": "firmware",
+   "s": 6.26,
+   "e": 6.56
+  },
+  {
+   "w": "and",
+   "s": 6.56,
+   "e": 6.78
+  },
+  {
+   "w": "software",
+   "s": 6.78,
+   "e": 7.08
+  },
+  {
+   "w": "connecting",
+   "s": 7.08,
+   "e": 7.46
+  },
+  {
+   "w": "these",
+   "s": 7.46,
+   "e": 7.82
+  },
+  {
+   "w": "components",
+   "s": 7.82,
+   "e": 8.24
+  },
+  {
+   "w": "along",
+   "s": 8.24,
+   "e": 8.58
+  },
+  {
+   "w": "with",
+   "s": 8.58,
+   "e": 8.8
+  },
+  {
+   "w": "the",
+   "s": 8.8,
+   "e": 8.88
+  },
+  {
+   "w": "procedure",
+   "s": 8.88,
+   "e": 9.18
+  },
+  {
+   "w": "to",
+   "s": 9.18,
+   "e": 9.5
+  },
+  {
+   "w": "test",
+   "s": 9.5,
+   "e": 9.8
+  },
+  {
+   "w": "the",
+   "s": 9.8,
+   "e": 10.0
+  },
+  {
+   "w": "signal",
+   "s": 10.0,
+   "e": 10.26
+  },
+  {
+   "w": "pathway.",
+   "s": 10.26,
+   "e": 10.64
+  },
+  {
+   "w": "The",
+   "s": 11.36,
+   "e": 11.56
+  },
+  {
+   "w": "hardware",
+   "s": 11.56,
+   "e": 11.9
+  },
+  {
+   "w": "demonstrates",
+   "s": 11.9,
+   "e": 12.4
+  },
+  {
+   "w": "acquisition,",
+   "s": 12.4,
+   "e": 13.02
+  },
+  {
+   "w": "while",
+   "s": 13.36,
+   "e": 13.6
+  },
+  {
+   "w": "our",
+   "s": 13.6,
+   "e": 13.72
+  },
+  {
+   "w": "detection",
+   "s": 13.72,
+   "e": 14.04
+  },
+  {
+   "w": "results",
+   "s": 14.04,
+   "e": 14.46
+  },
+  {
+   "w": "come",
+   "s": 14.46,
+   "e": 14.76
+  },
+  {
+   "w": "from",
+   "s": 14.76,
+   "e": 14.96
+  },
+  {
+   "w": "a",
+   "s": 14.96,
+   "e": 17.38
+  },
+  {
+   "w": "separate",
+   "s": 17.38,
+   "e": 17.38
+  }
+ ]
+}

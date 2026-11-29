@@ -1,0 +1,292 @@
+{
+ "file": "33c1d12760abc211f35070e7c5d3adbd.mp4",
+ "duration": 19.247875,
+ "text": "We trained using recordings from 96 patients, dividing them into five groups for cross-validation. We kept each patient's recordings together so the model couldn't learn from one part of someone's recording and then be tested on another. We also turned the alert threshold using training data only, helping us make a fair comparison between signal combinations.",
+ "words": [
+  {
+   "w": "We",
+   "s": 0.0,
+   "e": 0.82
+  },
+  {
+   "w": "trained",
+   "s": 0.82,
+   "e": 1.04
+  },
+  {
+   "w": "using",
+   "s": 1.04,
+   "e": 1.32
+  },
+  {
+   "w": "recordings",
+   "s": 1.32,
+   "e": 1.7
+  },
+  {
+   "w": "from",
+   "s": 1.7,
+   "e": 2.0
+  },
+  {
+   "w": "96",
+   "s": 2.0,
+   "e": 2.36
+  },
+  {
+   "w": "patients,",
+   "s": 2.36,
+   "e": 2.92
+  },
+  {
+   "w": "dividing",
+   "s": 3.0,
+   "e": 3.32
+  },
+  {
+   "w": "them",
+   "s": 3.32,
+   "e": 3.54
+  },
+  {
+   "w": "into",
+   "s": 3.54,
+   "e": 3.74
+  },
+  {
+   "w": "five",
+   "s": 3.74,
+   "e": 3.98
+  },
+  {
+   "w": "groups",
+   "s": 3.98,
+   "e": 4.22
+  },
+  {
+   "w": "for",
+   "s": 4.22,
+   "e": 4.4
+  },
+  {
+   "w": "cross",
+   "s": 4.4,
+   "e": 4.6
+  },
+  {
+   "w": "-validation.",
+   "s": 4.6,
+   "e": 5.2
+  },
+  {
+   "w": "We",
+   "s": 5.88,
+   "e": 6.04
+  },
+  {
+   "w": "kept",
+   "s": 6.04,
+   "e": 6.22
+  },
+  {
+   "w": "each",
+   "s": 6.22,
+   "e": 6.44
+  },
+  {
+   "w": "patient's",
+   "s": 6.44,
+   "e": 6.86
+  },
+  {
+   "w": "recordings",
+   "s": 6.86,
+   "e": 7.2
+  },
+  {
+   "w": "together",
+   "s": 7.2,
+   "e": 7.62
+  },
+  {
+   "w": "so",
+   "s": 7.62,
+   "e": 7.9
+  },
+  {
+   "w": "the",
+   "s": 7.9,
+   "e": 8.02
+  },
+  {
+   "w": "model",
+   "s": 8.02,
+   "e": 8.22
+  },
+  {
+   "w": "couldn't",
+   "s": 8.22,
+   "e": 8.54
+  },
+  {
+   "w": "learn",
+   "s": 8.54,
+   "e": 8.72
+  },
+  {
+   "w": "from",
+   "s": 8.72,
+   "e": 8.96
+  },
+  {
+   "w": "one",
+   "s": 8.96,
+   "e": 9.16
+  },
+  {
+   "w": "part",
+   "s": 9.16,
+   "e": 9.34
+  },
+  {
+   "w": "of",
+   "s": 9.34,
+   "e": 9.46
+  },
+  {
+   "w": "someone's",
+   "s": 9.46,
+   "e": 9.72
+  },
+  {
+   "w": "recording",
+   "s": 9.72,
+   "e": 10.06
+  },
+  {
+   "w": "and",
+   "s": 10.06,
+   "e": 10.34
+  },
+  {
+   "w": "then",
+   "s": 10.34,
+   "e": 10.46
+  },
+  {
+   "w": "be",
+   "s": 10.46,
+   "e": 10.58
+  },
+  {
+   "w": "tested",
+   "s": 10.58,
+   "e": 10.76
+  },
+  {
+   "w": "on",
+   "s": 10.76,
+   "e": 11.04
+  },
+  {
+   "w": "another.",
+   "s": 11.04,
+   "e": 11.36
+  },
+  {
+   "w": "We",
+   "s": 12.0,
+   "e": 12.22
+  },
+  {
+   "w": "also",
+   "s": 12.22,
+   "e": 12.42
+  },
+  {
+   "w": "turned",
+   "s": 12.42,
+   "e": 12.66
+  },
+  {
+   "w": "the",
+   "s": 12.66,
+   "e": 12.84
+  },
+  {
+   "w": "alert",
+   "s": 12.84,
+   "e": 13.08
+  },
+  {
+   "w": "threshold",
+   "s": 13.08,
+   "e": 13.46
+  },
+  {
+   "w": "using",
+   "s": 13.46,
+   "e": 13.78
+  },
+  {
+   "w": "training",
+   "s": 13.78,
+   "e": 14.08
+  },
+  {
+   "w": "data",
+   "s": 14.08,
+   "e": 14.36
+  },
+  {
+   "w": "only,",
+   "s": 14.36,
+   "e": 14.72
+  },
+  {
+   "w": "helping",
+   "s": 15.06,
+   "e": 15.36
+  },
+  {
+   "w": "us",
+   "s": 15.36,
+   "e": 15.56
+  },
+  {
+   "w": "make",
+   "s": 15.56,
+   "e": 15.78
+  },
+  {
+   "w": "a",
+   "s": 15.78,
+   "e": 16.04
+  },
+  {
+   "w": "fair",
+   "s": 16.04,
+   "e": 16.22
+  },
+  {
+   "w": "comparison",
+   "s": 16.22,
+   "e": 16.74
+  },
+  {
+   "w": "between",
+   "s": 16.74,
+   "e": 17.08
+  },
+  {
+   "w": "signal",
+   "s": 17.08,
+   "e": 17.38
+  },
+  {
+   "w": "combinations.",
+   "s": 17.38,
+   "e": 17.94
+  }
+ ]
+}

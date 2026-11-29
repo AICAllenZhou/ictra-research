@@ -1,0 +1,67 @@
+{
+ "file": "c4964_carina_replay_retake.mp4",
+ "duration": 5.8453125,
+ "text": "The system then triggers an alert 28 seconds after the seizure begins.",
+ "words": [
+  {
+   "w": "The",
+   "s": 0.0,
+   "e": 1.08
+  },
+  {
+   "w": "system",
+   "s": 1.08,
+   "e": 1.42
+  },
+  {
+   "w": "then",
+   "s": 1.42,
+   "e": 1.66
+  },
+  {
+   "w": "triggers",
+   "s": 1.66,
+   "e": 2.02
+  },
+  {
+   "w": "an",
+   "s": 2.02,
+   "e": 2.24
+  },
+  {
+   "w": "alert",
+   "s": 2.24,
+   "e": 2.48
+  },
+  {
+   "w": "28",
+   "s": 2.48,
+   "e": 2.94
+  },
+  {
+   "w": "seconds",
+   "s": 2.94,
+   "e": 3.34
+  },
+  {
+   "w": "after",
+   "s": 3.34,
+   "e": 3.74
+  },
+  {
+   "w": "the",
+   "s": 3.74,
+   "e": 3.96
+  },
+  {
+   "w": "seizure",
+   "s": 3.96,
+   "e": 4.22
+  },
+  {
+   "w": "begins.",
+   "s": 4.22,
+   "e": 4.58
+  }
+ ]
+}

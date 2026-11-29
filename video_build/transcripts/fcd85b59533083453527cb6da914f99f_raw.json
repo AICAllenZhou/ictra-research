@@ -1,0 +1,227 @@
+{
+ "file": "fcd85b59533083453527cb6da914f99f_raw.mp4",
+ "duration": 18.004,
+ "text": "We also designed a Caregiver app prototype. It displays the signals and alerts, allowing caregivers to acknowledge an alert or report it when it's incorrect. We would also want the interface to make it clear that no alert doesn't necessarily mean no seizure occurred.",
+ "words": [
+  {
+   "w": "We",
+   "s": 0.74,
+   "e": 1.36
+  },
+  {
+   "w": "also",
+   "s": 1.36,
+   "e": 1.62
+  },
+  {
+   "w": "designed",
+   "s": 1.62,
+   "e": 2.02
+  },
+  {
+   "w": "a",
+   "s": 2.02,
+   "e": 2.22
+  },
+  {
+   "w": "Caregiver",
+   "s": 2.22,
+   "e": 2.64
+  },
+  {
+   "w": "app",
+   "s": 2.64,
+   "e": 2.9
+  },
+  {
+   "w": "prototype.",
+   "s": 2.9,
+   "e": 3.36
+  },
+  {
+   "w": "It",
+   "s": 4.06,
+   "e": 4.08
+  },
+  {
+   "w": "displays",
+   "s": 4.08,
+   "e": 4.4
+  },
+  {
+   "w": "the",
+   "s": 4.4,
+   "e": 4.64
+  },
+  {
+   "w": "signals",
+   "s": 4.64,
+   "e": 4.94
+  },
+  {
+   "w": "and",
+   "s": 4.94,
+   "e": 5.22
+  },
+  {
+   "w": "alerts,",
+   "s": 5.22,
+   "e": 5.54
+  },
+  {
+   "w": "allowing",
+   "s": 6.14,
+   "e": 6.48
+  },
+  {
+   "w": "caregivers",
+   "s": 6.48,
+   "e": 6.9
+  },
+  {
+   "w": "to",
+   "s": 6.9,
+   "e": 7.3
+  },
+  {
+   "w": "acknowledge",
+   "s": 7.3,
+   "e": 7.62
+  },
+  {
+   "w": "an",
+   "s": 7.62,
+   "e": 7.86
+  },
+  {
+   "w": "alert",
+   "s": 7.86,
+   "e": 8.14
+  },
+  {
+   "w": "or",
+   "s": 8.14,
+   "e": 8.62
+  },
+  {
+   "w": "report",
+   "s": 8.62,
+   "e": 8.94
+  },
+  {
+   "w": "it",
+   "s": 8.94,
+   "e": 9.08
+  },
+  {
+   "w": "when",
+   "s": 9.08,
+   "e": 9.2
+  },
+  {
+   "w": "it's",
+   "s": 9.2,
+   "e": 9.38
+  },
+  {
+   "w": "incorrect.",
+   "s": 9.38,
+   "e": 9.76
+  },
+  {
+   "w": "We",
+   "s": 10.88,
+   "e": 11.04
+  },
+  {
+   "w": "would",
+   "s": 11.04,
+   "e": 11.18
+  },
+  {
+   "w": "also",
+   "s": 11.18,
+   "e": 11.42
+  },
+  {
+   "w": "want",
+   "s": 11.42,
+   "e": 11.6
+  },
+  {
+   "w": "the",
+   "s": 11.6,
+   "e": 11.78
+  },
+  {
+   "w": "interface",
+   "s": 11.78,
+   "e": 12.08
+  },
+  {
+   "w": "to",
+   "s": 12.08,
+   "e": 12.38
+  },
+  {
+   "w": "make",
+   "s": 12.38,
+   "e": 12.5
+  },
+  {
+   "w": "it",
+   "s": 12.5,
+   "e": 12.72
+  },
+  {
+   "w": "clear",
+   "s": 12.72,
+   "e": 12.88
+  },
+  {
+   "w": "that",
+   "s": 12.88,
+   "e": 13.42
+  },
+  {
+   "w": "no",
+   "s": 13.42,
+   "e": 13.66
+  },
+  {
+   "w": "alert",
+   "s": 13.66,
+   "e": 14.02
+  },
+  {
+   "w": "doesn't",
+   "s": 14.02,
+   "e": 14.64
+  },
+  {
+   "w": "necessarily",
+   "s": 14.64,
+   "e": 15.04
+  },
+  {
+   "w": "mean",
+   "s": 15.04,
+   "e": 15.5
+  },
+  {
+   "w": "no",
+   "s": 15.5,
+   "e": 15.92
+  },
+  {
+   "w": "seizure",
+   "s": 15.92,
+   "e": 16.16
+  },
+  {
+   "w": "occurred.",
+   "s": 16.16,
+   "e": 16.6
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "file": "2c5afc67f298787dd2cff1eb33dda58d.mp4",
+ "duration": 27.003375,
+ "text": "We experimented with multimodal fusion, combining EEG with heart activity, muscle activity, and movement. Instead of programming specific rules for what a seizure should look like, we trained a classifier to recognize patterns across these signals. We compared different combinations under the same conditions to see what each signal contributed. With all four signals, false alarms dropped from 0.83 per day to 0.04.",
+ "words": [
+  {
+   "w": "We",
+   "s": 0.76,
+   "e": 1.36
+  },
+  {
+   "w": "experimented",
+   "s": 1.36,
+   "e": 1.96
+  },
+  {
+   "w": "with",
+   "s": 1.96,
+   "e": 2.32
+  },
+  {
+   "w": "multimodal",
+   "s": 2.32,
+   "e": 2.94
+  },
+  {
+   "w": "fusion,",
+   "s": 2.94,
+   "e": 3.28
+  },
+  {
+   "w": "combining",
+   "s": 3.58,
+   "e": 4.02
+  },
+  {
+   "w": "EEG",
+   "s": 4.02,
+   "e": 4.52
+  },
+  {
+   "w": "with",
+   "s": 4.52,
+   "e": 4.94
+  },
+  {
+   "w": "heart",
+   "s": 4.94,
+   "e": 5.14
+  },
+  {
+   "w": "activity,",
+   "s": 5.14,
+   "e": 5.62
+  },
+  {
+   "w": "muscle",
+   "s": 5.98,
+   "e": 6.14
+  },
+  {
+   "w": "activity,",
+   "s": 6.14,
+   "e": 6.64
+  },
+  {
+   "w": "and",
+   "s": 6.84,
+   "e": 6.98
+  },
+  {
+   "w": "movement.",
+   "s": 6.98,
+   "e": 7.3
+  },
+  {
+   "w": "Instead",
+   "s": 7.96,
+   "e": 8.26
+  },
+  {
+   "w": "of",
+   "s": 8.26,
+   "e": 8.42
+  },
+  {
+   "w": "programming",
+   "s": 8.42,
+   "e": 8.92
+  },
+  {
+   "w": "specific",
+   "s": 8.92,
+   "e": 9.3
+  },
+  {
+   "w": "rules",
+   "s": 9.3,
+   "e": 9.78
+  },
+  {
+   "w": "for",
+   "s": 9.78,
+   "e": 10.02
+  },
+  {
+   "w": "what",
+   "s": 10.02,
+   "e": 10.18
+  },
+  {
+   "w": "a",
+   "s": 10.18,
+   "e": 10.28
+  },
+  {
+   "w": "seizure",
+   "s": 10.28,
+   "e": 10.5
+  },
+  {
+   "w": "should",
+   "s": 10.5,
+   "e": 10.72
+  },
+  {
+   "w": "look",
+   "s": 10.72,
+   "e": 10.92
+  },
+  {
+   "w": "like,",
+   "s": 10.92,
+   "e": 11.16
+  },
+  {
+   "w": "we",
+   "s": 11.42,
+   "e": 11.64
+  },
+  {
+   "w": "trained",
+   "s": 11.64,
+   "e": 11.82
+  },
+  {
+   "w": "a",
+   "s": 11.82,
+   "e": 12.0
+  },
+  {
+   "w": "classifier",
+   "s": 12.0,
+   "e": 12.52
+  },
+  {
+   "w": "to",
+   "s": 12.52,
+   "e": 12.7
+  },
+  {
+   "w": "recognize",
+   "s": 12.7,
+   "e": 13.08
+  },
+  {
+   "w": "patterns",
+   "s": 13.08,
+   "e": 13.54
+  },
+  {
+   "w": "across",
+   "s": 13.54,
+   "e": 13.9
+  },
+  {
+   "w": "these",
+   "s": 13.9,
+   "e": 14.22
+  },
+  {
+   "w": "signals.",
+   "s": 14.22,
+   "e": 14.54
+  },
+  {
+   "w": "We",
+   "s": 15.3,
+   "e": 15.56
+  },
+  {
+   "w": "compared",
+   "s": 15.56,
+   "e": 15.84
+  },
+  {
+   "w": "different",
+   "s": 15.84,
+   "e": 16.2
+  },
+  {
+   "w": "combinations",
+   "s": 16.2,
+   "e": 16.82
+  },
+  {
+   "w": "under",
+   "s": 16.82,
+   "e": 17.22
+  },
+  {
+   "w": "the",
+   "s": 17.22,
+   "e": 17.42
+  },
+  {
+   "w": "same",
+   "s": 17.42,
+   "e": 17.62
+  },
+  {
+   "w": "conditions",
+   "s": 17.62,
+   "e": 18.08
+  },
+  {
+   "w": "to",
+   "s": 18.08,
+   "e": 18.38
+  },
+  {
+   "w": "see",
+   "s": 18.38,
+   "e": 18.56
+  },
+  {
+   "w": "what",
+   "s": 18.56,
+   "e": 18.74
+  },
+  {
+   "w": "each",
+   "s": 18.74,
+   "e": 18.96
+  },
+  {
+   "w": "signal",
+   "s": 18.96,
+   "e": 19.24
+  },
+  {
+   "w": "contributed.",
+   "s": 19.24,
+   "e": 19.76
+  },
+  {
+   "w": "With",
+   "s": 20.28,
+   "e": 20.54
+  },
+  {
+   "w": "all",
+   "s": 20.54,
+   "e": 20.74
+  },
+  {
+   "w": "four",
+   "s": 20.74,
+   "e": 21.0
+  },
+  {
+   "w": "signals,",
+   "s": 21.0,
+   "e": 21.46
+  },
+  {
+   "w": "false",
+   "s": 21.74,
+   "e": 22.0
+  },
+  {
+   "w": "alarms",
+   "s": 22.0,
+   "e": 22.36
+  },
+  {
+   "w": "dropped",
+   "s": 22.36,
+   "e": 22.66
+  },
+  {
+   "w": "from",
+   "s": 22.66,
+   "e": 22.9
+  },
+  {
+   "w": "0",
+   "s": 22.9,
+   "e": 23.18
+  },
+  {
+   "w": ".83",
+   "s": 23.18,
+   "e": 23.72
+  },
+  {
+   "w": "per",
+   "s": 23.72,
+   "e": 24.14
+  },
+  {
+   "w": "day",
+   "s": 24.14,
+   "e": 24.34
+  },
+  {
+   "w": "to",
+   "s": 24.34,
+   "e": 24.58
+  },
+  {
+   "w": "0",
+   "s": 24.58,
+   "e": 24.82
+  },
+  {
+   "w": ".04.",
+   "s": 24.82,
+   "e": 25.44
+  }
+ ]
+}

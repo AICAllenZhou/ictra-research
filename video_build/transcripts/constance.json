@@ -1,0 +1,292 @@
+{
+ "file": "constance.mp4",
+ "duration": 21.952,
+ "text": "My focus was bringing together the different signal models and evaluating whether the combined approach actually performed better. We tested different configurations, documented unsuccessful approaches, and also set aside data from patients the model had never seen. That independent test was important because we wanted to understand how the system performed beyond the recordings used during development.",
+ "words": [
+  {
+   "w": "My",
+   "s": 0.0,
+   "e": 1.06
+  },
+  {
+   "w": "focus",
+   "s": 1.06,
+   "e": 1.38
+  },
+  {
+   "w": "was",
+   "s": 1.38,
+   "e": 1.66
+  },
+  {
+   "w": "bringing",
+   "s": 1.66,
+   "e": 1.96
+  },
+  {
+   "w": "together",
+   "s": 1.96,
+   "e": 2.42
+  },
+  {
+   "w": "the",
+   "s": 2.42,
+   "e": 2.6
+  },
+  {
+   "w": "different",
+   "s": 2.6,
+   "e": 2.9
+  },
+  {
+   "w": "signal",
+   "s": 2.9,
+   "e": 3.2
+  },
+  {
+   "w": "models",
+   "s": 3.2,
+   "e": 3.64
+  },
+  {
+   "w": "and",
+   "s": 3.64,
+   "e": 3.88
+  },
+  {
+   "w": "evaluating",
+   "s": 3.88,
+   "e": 4.38
+  },
+  {
+   "w": "whether",
+   "s": 4.38,
+   "e": 4.64
+  },
+  {
+   "w": "the",
+   "s": 4.64,
+   "e": 4.84
+  },
+  {
+   "w": "combined",
+   "s": 4.84,
+   "e": 5.2
+  },
+  {
+   "w": "approach",
+   "s": 5.2,
+   "e": 5.62
+  },
+  {
+   "w": "actually",
+   "s": 5.62,
+   "e": 6.08
+  },
+  {
+   "w": "performed",
+   "s": 6.08,
+   "e": 6.48
+  },
+  {
+   "w": "better.",
+   "s": 6.48,
+   "e": 6.82
+  },
+  {
+   "w": "We",
+   "s": 7.32,
+   "e": 7.5
+  },
+  {
+   "w": "tested",
+   "s": 7.5,
+   "e": 7.74
+  },
+  {
+   "w": "different",
+   "s": 7.74,
+   "e": 8.14
+  },
+  {
+   "w": "configurations,",
+   "s": 8.14,
+   "e": 8.86
+  },
+  {
+   "w": "documented",
+   "s": 9.14,
+   "e": 9.62
+  },
+  {
+   "w": "unsuccessful",
+   "s": 9.62,
+   "e": 10.22
+  },
+  {
+   "w": "approaches,",
+   "s": 10.22,
+   "e": 10.88
+  },
+  {
+   "w": "and",
+   "s": 11.08,
+   "e": 11.46
+  },
+  {
+   "w": "also",
+   "s": 11.46,
+   "e": 11.7
+  },
+  {
+   "w": "set",
+   "s": 11.7,
+   "e": 11.94
+  },
+  {
+   "w": "aside",
+   "s": 11.94,
+   "e": 12.18
+  },
+  {
+   "w": "data",
+   "s": 12.18,
+   "e": 12.44
+  },
+  {
+   "w": "from",
+   "s": 12.44,
+   "e": 12.64
+  },
+  {
+   "w": "patients",
+   "s": 12.64,
+   "e": 12.94
+  },
+  {
+   "w": "the",
+   "s": 12.94,
+   "e": 13.18
+  },
+  {
+   "w": "model",
+   "s": 13.18,
+   "e": 13.4
+  },
+  {
+   "w": "had",
+   "s": 13.4,
+   "e": 13.58
+  },
+  {
+   "w": "never",
+   "s": 13.58,
+   "e": 13.78
+  },
+  {
+   "w": "seen.",
+   "s": 13.78,
+   "e": 14.1
+  },
+  {
+   "w": "That",
+   "s": 14.62,
+   "e": 14.82
+  },
+  {
+   "w": "independent",
+   "s": 14.82,
+   "e": 15.18
+  },
+  {
+   "w": "test",
+   "s": 15.18,
+   "e": 15.54
+  },
+  {
+   "w": "was",
+   "s": 15.54,
+   "e": 15.74
+  },
+  {
+   "w": "important",
+   "s": 15.74,
+   "e": 16.06
+  },
+  {
+   "w": "because",
+   "s": 16.06,
+   "e": 16.34
+  },
+  {
+   "w": "we",
+   "s": 16.34,
+   "e": 16.5
+  },
+  {
+   "w": "wanted",
+   "s": 16.5,
+   "e": 16.66
+  },
+  {
+   "w": "to",
+   "s": 16.66,
+   "e": 16.84
+  },
+  {
+   "w": "understand",
+   "s": 16.84,
+   "e": 17.22
+  },
+  {
+   "w": "how",
+   "s": 17.22,
+   "e": 17.46
+  },
+  {
+   "w": "the",
+   "s": 17.46,
+   "e": 17.6
+  },
+  {
+   "w": "system",
+   "s": 17.6,
+   "e": 17.86
+  },
+  {
+   "w": "performed",
+   "s": 17.86,
+   "e": 18.36
+  },
+  {
+   "w": "beyond",
+   "s": 18.36,
+   "e": 18.98
+  },
+  {
+   "w": "the",
+   "s": 18.98,
+   "e": 19.24
+  },
+  {
+   "w": "recordings",
+   "s": 19.24,
+   "e": 19.56
+  },
+  {
+   "w": "used",
+   "s": 19.56,
+   "e": 19.96
+  },
+  {
+   "w": "during",
+   "s": 19.96,
+   "e": 20.32
+  },
+  {
+   "w": "development.",
+   "s": 20.32,
+   "e": 20.78
+  }
+ ]
+}

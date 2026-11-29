@@ -1,0 +1,272 @@
+{
+ "file": "e14fc95a3298cbed5192bc293890649d.mp4",
+ "duration": 20.316,
+ "text": "For example, one version improved our F1 score and reduced false alarms, but it also lowered sensitivity, which means that more seizures were missed. Because detecting seizures was our main priority, we rejected that version despite its improvements elsewhere. We also corrected an error in our threshold search procedure and repeated the evaluation.",
+ "words": [
+  {
+   "w": "For",
+   "s": 0.0,
+   "e": 0.62
+  },
+  {
+   "w": "example,",
+   "s": 0.62,
+   "e": 0.94
+  },
+  {
+   "w": "one",
+   "s": 1.46,
+   "e": 1.7
+  },
+  {
+   "w": "version",
+   "s": 1.7,
+   "e": 2.08
+  },
+  {
+   "w": "improved",
+   "s": 2.08,
+   "e": 2.56
+  },
+  {
+   "w": "our",
+   "s": 2.56,
+   "e": 2.74
+  },
+  {
+   "w": "F1",
+   "s": 2.74,
+   "e": 3.1
+  },
+  {
+   "w": "score",
+   "s": 3.1,
+   "e": 3.46
+  },
+  {
+   "w": "and",
+   "s": 3.46,
+   "e": 3.72
+  },
+  {
+   "w": "reduced",
+   "s": 3.72,
+   "e": 4.06
+  },
+  {
+   "w": "false",
+   "s": 4.06,
+   "e": 4.34
+  },
+  {
+   "w": "alarms,",
+   "s": 4.34,
+   "e": 4.82
+  },
+  {
+   "w": "but",
+   "s": 5.04,
+   "e": 5.32
+  },
+  {
+   "w": "it",
+   "s": 5.32,
+   "e": 5.44
+  },
+  {
+   "w": "also",
+   "s": 5.44,
+   "e": 5.72
+  },
+  {
+   "w": "lowered",
+   "s": 5.72,
+   "e": 6.1
+  },
+  {
+   "w": "sensitivity,",
+   "s": 6.1,
+   "e": 6.68
+  },
+  {
+   "w": "which",
+   "s": 7.0,
+   "e": 7.1
+  },
+  {
+   "w": "means",
+   "s": 7.1,
+   "e": 7.3
+  },
+  {
+   "w": "that",
+   "s": 7.3,
+   "e": 7.54
+  },
+  {
+   "w": "more",
+   "s": 7.54,
+   "e": 7.78
+  },
+  {
+   "w": "seizures",
+   "s": 7.78,
+   "e": 8.06
+  },
+  {
+   "w": "were",
+   "s": 8.06,
+   "e": 8.38
+  },
+  {
+   "w": "missed.",
+   "s": 8.38,
+   "e": 8.66
+  },
+  {
+   "w": "Because",
+   "s": 9.44,
+   "e": 9.64
+  },
+  {
+   "w": "detecting",
+   "s": 9.64,
+   "e": 10.12
+  },
+  {
+   "w": "seizures",
+   "s": 10.12,
+   "e": 10.44
+  },
+  {
+   "w": "was",
+   "s": 10.44,
+   "e": 10.7
+  },
+  {
+   "w": "our",
+   "s": 10.7,
+   "e": 10.86
+  },
+  {
+   "w": "main",
+   "s": 10.86,
+   "e": 11.06
+  },
+  {
+   "w": "priority,",
+   "s": 11.06,
+   "e": 11.62
+  },
+  {
+   "w": "we",
+   "s": 11.9,
+   "e": 12.12
+  },
+  {
+   "w": "rejected",
+   "s": 12.12,
+   "e": 12.46
+  },
+  {
+   "w": "that",
+   "s": 12.46,
+   "e": 12.74
+  },
+  {
+   "w": "version",
+   "s": 12.74,
+   "e": 13.04
+  },
+  {
+   "w": "despite",
+   "s": 13.04,
+   "e": 13.4
+  },
+  {
+   "w": "its",
+   "s": 13.4,
+   "e": 13.62
+  },
+  {
+   "w": "improvements",
+   "s": 13.62,
+   "e": 14.04
+  },
+  {
+   "w": "elsewhere.",
+   "s": 14.04,
+   "e": 14.6
+  },
+  {
+   "w": "We",
+   "s": 15.06,
+   "e": 15.22
+  },
+  {
+   "w": "also",
+   "s": 15.22,
+   "e": 15.48
+  },
+  {
+   "w": "corrected",
+   "s": 15.48,
+   "e": 15.88
+  },
+  {
+   "w": "an",
+   "s": 15.88,
+   "e": 16.16
+  },
+  {
+   "w": "error",
+   "s": 16.16,
+   "e": 16.36
+  },
+  {
+   "w": "in",
+   "s": 16.36,
+   "e": 16.68
+  },
+  {
+   "w": "our",
+   "s": 16.68,
+   "e": 16.84
+  },
+  {
+   "w": "threshold",
+   "s": 16.84,
+   "e": 17.22
+  },
+  {
+   "w": "search",
+   "s": 17.22,
+   "e": 17.58
+  },
+  {
+   "w": "procedure",
+   "s": 17.58,
+   "e": 18.08
+  },
+  {
+   "w": "and",
+   "s": 18.08,
+   "e": 18.38
+  },
+  {
+   "w": "repeated",
+   "s": 18.38,
+   "e": 18.74
+  },
+  {
+   "w": "the",
+   "s": 18.74,
+   "e": 18.94
+  },
+  {
+   "w": "evaluation.",
+   "s": 18.94,
+   "e": 19.48
+  }
+ ]
+}

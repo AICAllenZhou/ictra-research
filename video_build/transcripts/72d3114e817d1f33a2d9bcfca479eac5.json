@@ -1,0 +1,377 @@
+{
+ "file": "72d3114e817d1f33a2d9bcfca479eac5.mp4",
+ "duration": 26.4460625,
+ "text": "ICTRA is still a research prototype and not a medical device. And because missed seizures can give families a false sense of security, we're careful about what our results do and don't show. Our next steps include improving detection across different seizure types and testing the system on additional patient groups. For families like mine, the hope is that continuous monitoring could eventually provide a more reliable picture of what happens between doctors' appointments.",
+ "words": [
+  {
+   "w": "ICTRA",
+   "s": 0.0,
+   "e": 0.74
+  },
+  {
+   "w": "is",
+   "s": 0.74,
+   "e": 0.9
+  },
+  {
+   "w": "still",
+   "s": 0.9,
+   "e": 1.18
+  },
+  {
+   "w": "a",
+   "s": 1.18,
+   "e": 1.36
+  },
+  {
+   "w": "research",
+   "s": 1.36,
+   "e": 1.64
+  },
+  {
+   "w": "prototype",
+   "s": 1.64,
+   "e": 2.16
+  },
+  {
+   "w": "and",
+   "s": 2.16,
+   "e": 2.4
+  },
+  {
+   "w": "not",
+   "s": 2.4,
+   "e": 2.6
+  },
+  {
+   "w": "a",
+   "s": 2.6,
+   "e": 2.74
+  },
+  {
+   "w": "medical",
+   "s": 2.74,
+   "e": 3.02
+  },
+  {
+   "w": "device.",
+   "s": 3.02,
+   "e": 3.46
+  },
+  {
+   "w": "And",
+   "s": 4.0,
+   "e": 4.04
+  },
+  {
+   "w": "because",
+   "s": 4.04,
+   "e": 4.32
+  },
+  {
+   "w": "missed",
+   "s": 4.32,
+   "e": 4.58
+  },
+  {
+   "w": "seizures",
+   "s": 4.58,
+   "e": 4.96
+  },
+  {
+   "w": "can",
+   "s": 4.96,
+   "e": 5.28
+  },
+  {
+   "w": "give",
+   "s": 5.28,
+   "e": 5.5
+  },
+  {
+   "w": "families",
+   "s": 5.5,
+   "e": 5.88
+  },
+  {
+   "w": "a",
+   "s": 5.88,
+   "e": 6.1
+  },
+  {
+   "w": "false",
+   "s": 6.1,
+   "e": 6.3
+  },
+  {
+   "w": "sense",
+   "s": 6.3,
+   "e": 6.56
+  },
+  {
+   "w": "of",
+   "s": 6.56,
+   "e": 6.7
+  },
+  {
+   "w": "security,",
+   "s": 6.7,
+   "e": 7.22
+  },
+  {
+   "w": "we're",
+   "s": 7.52,
+   "e": 7.72
+  },
+  {
+   "w": "careful",
+   "s": 7.72,
+   "e": 8.06
+  },
+  {
+   "w": "about",
+   "s": 8.06,
+   "e": 8.32
+  },
+  {
+   "w": "what",
+   "s": 8.32,
+   "e": 8.5
+  },
+  {
+   "w": "our",
+   "s": 8.5,
+   "e": 8.62
+  },
+  {
+   "w": "results",
+   "s": 8.62,
+   "e": 8.96
+  },
+  {
+   "w": "do",
+   "s": 8.96,
+   "e": 9.38
+  },
+  {
+   "w": "and",
+   "s": 9.38,
+   "e": 9.72
+  },
+  {
+   "w": "don't",
+   "s": 9.72,
+   "e": 9.92
+  },
+  {
+   "w": "show.",
+   "s": 9.92,
+   "e": 10.24
+  },
+  {
+   "w": "Our",
+   "s": 10.92,
+   "e": 11.1
+  },
+  {
+   "w": "next",
+   "s": 11.1,
+   "e": 11.34
+  },
+  {
+   "w": "steps",
+   "s": 11.34,
+   "e": 11.68
+  },
+  {
+   "w": "include",
+   "s": 11.68,
+   "e": 12.16
+  },
+  {
+   "w": "improving",
+   "s": 12.16,
+   "e": 12.74
+  },
+  {
+   "w": "detection",
+   "s": 12.74,
+   "e": 13.18
+  },
+  {
+   "w": "across",
+   "s": 13.18,
+   "e": 13.74
+  },
+  {
+   "w": "different",
+   "s": 13.74,
+   "e": 14.1
+  },
+  {
+   "w": "seizure",
+   "s": 14.1,
+   "e": 14.34
+  },
+  {
+   "w": "types",
+   "s": 14.34,
+   "e": 14.8
+  },
+  {
+   "w": "and",
+   "s": 14.8,
+   "e": 15.24
+  },
+  {
+   "w": "testing",
+   "s": 15.24,
+   "e": 15.58
+  },
+  {
+   "w": "the",
+   "s": 15.58,
+   "e": 15.78
+  },
+  {
+   "w": "system",
+   "s": 15.78,
+   "e": 16.06
+  },
+  {
+   "w": "on",
+   "s": 16.06,
+   "e": 16.28
+  },
+  {
+   "w": "additional",
+   "s": 16.28,
+   "e": 16.62
+  },
+  {
+   "w": "patient",
+   "s": 16.62,
+   "e": 16.94
+  },
+  {
+   "w": "groups.",
+   "s": 16.94,
+   "e": 17.36
+  },
+  {
+   "w": "For",
+   "s": 18.02,
+   "e": 18.18
+  },
+  {
+   "w": "families",
+   "s": 18.18,
+   "e": 18.54
+  },
+  {
+   "w": "like",
+   "s": 18.54,
+   "e": 18.8
+  },
+  {
+   "w": "mine,",
+   "s": 18.8,
+   "e": 19.1
+  },
+  {
+   "w": "the",
+   "s": 19.22,
+   "e": 19.3
+  },
+  {
+   "w": "hope",
+   "s": 19.3,
+   "e": 19.46
+  },
+  {
+   "w": "is",
+   "s": 19.46,
+   "e": 19.6
+  },
+  {
+   "w": "that",
+   "s": 19.6,
+   "e": 19.76
+  },
+  {
+   "w": "continuous",
+   "s": 19.76,
+   "e": 20.16
+  },
+  {
+   "w": "monitoring",
+   "s": 20.16,
+   "e": 20.72
+  },
+  {
+   "w": "could",
+   "s": 20.72,
+   "e": 21.2
+  },
+  {
+   "w": "eventually",
+   "s": 21.2,
+   "e": 21.48
+  },
+  {
+   "w": "provide",
+   "s": 21.48,
+   "e": 21.92
+  },
+  {
+   "w": "a",
+   "s": 21.92,
+   "e": 22.12
+  },
+  {
+   "w": "more",
+   "s": 22.12,
+   "e": 22.32
+  },
+  {
+   "w": "reliable",
+   "s": 22.32,
+   "e": 22.78
+  },
+  {
+   "w": "picture",
+   "s": 22.78,
+   "e": 23.2
+  },
+  {
+   "w": "of",
+   "s": 23.2,
+   "e": 23.48
+  },
+  {
+   "w": "what",
+   "s": 23.48,
+   "e": 23.66
+  },
+  {
+   "w": "happens",
+   "s": 23.66,
+   "e": 24.04
+  },
+  {
+   "w": "between",
+   "s": 24.04,
+   "e": 24.56
+  },
+  {
+   "w": "doctors'",
+   "s": 24.56,
+   "e": 24.94
+  },
+  {
+   "w": "appointments.",
+   "s": 25.18,
+   "e": 25.38
+  }
+ ]
+}

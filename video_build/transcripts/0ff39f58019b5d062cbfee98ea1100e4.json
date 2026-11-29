@@ -1,0 +1,272 @@
+{
+ "file": "0ff39f58019b5d062cbfee98ea1100e4.mp4",
+ "duration": 24.100875,
+ "text": "We began with two EEG channels behind the ear, measuring the electrical activity in the brain. Our first model could recognize convulsive seizures, but had trouble recognizing the other seizure types. We wondered whether adding additional information from other parts of the body could improve detection, especially when brain activity alone wasn't enough.",
+ "words": [
+  {
+   "w": "We",
+   "s": 2.46,
+   "e": 3.14
+  },
+  {
+   "w": "began",
+   "s": 3.14,
+   "e": 3.46
+  },
+  {
+   "w": "with",
+   "s": 3.46,
+   "e": 3.64
+  },
+  {
+   "w": "two",
+   "s": 3.64,
+   "e": 3.88
+  },
+  {
+   "w": "EEG",
+   "s": 3.88,
+   "e": 4.24
+  },
+  {
+   "w": "channels",
+   "s": 4.24,
+   "e": 4.6
+  },
+  {
+   "w": "behind",
+   "s": 4.6,
+   "e": 4.9
+  },
+  {
+   "w": "the",
+   "s": 4.9,
+   "e": 5.06
+  },
+  {
+   "w": "ear,",
+   "s": 5.06,
+   "e": 5.36
+  },
+  {
+   "w": "measuring",
+   "s": 5.96,
+   "e": 6.42
+  },
+  {
+   "w": "the",
+   "s": 6.42,
+   "e": 6.68
+  },
+  {
+   "w": "electrical",
+   "s": 6.68,
+   "e": 7.04
+  },
+  {
+   "w": "activity",
+   "s": 7.04,
+   "e": 7.46
+  },
+  {
+   "w": "in",
+   "s": 7.46,
+   "e": 7.66
+  },
+  {
+   "w": "the",
+   "s": 7.66,
+   "e": 7.74
+  },
+  {
+   "w": "brain.",
+   "s": 7.74,
+   "e": 7.96
+  },
+  {
+   "w": "Our",
+   "s": 8.76,
+   "e": 9.02
+  },
+  {
+   "w": "first",
+   "s": 9.02,
+   "e": 9.24
+  },
+  {
+   "w": "model",
+   "s": 9.24,
+   "e": 9.6
+  },
+  {
+   "w": "could",
+   "s": 9.6,
+   "e": 9.84
+  },
+  {
+   "w": "recognize",
+   "s": 9.84,
+   "e": 10.2
+  },
+  {
+   "w": "convulsive",
+   "s": 10.2,
+   "e": 10.6
+  },
+  {
+   "w": "seizures,",
+   "s": 10.6,
+   "e": 11.0
+  },
+  {
+   "w": "but",
+   "s": 11.54,
+   "e": 11.78
+  },
+  {
+   "w": "had",
+   "s": 11.78,
+   "e": 11.96
+  },
+  {
+   "w": "trouble",
+   "s": 11.96,
+   "e": 12.24
+  },
+  {
+   "w": "recognizing",
+   "s": 12.24,
+   "e": 12.82
+  },
+  {
+   "w": "the",
+   "s": 12.82,
+   "e": 13.16
+  },
+  {
+   "w": "other",
+   "s": 13.16,
+   "e": 13.4
+  },
+  {
+   "w": "seizure",
+   "s": 13.4,
+   "e": 13.6
+  },
+  {
+   "w": "types.",
+   "s": 13.6,
+   "e": 14.02
+  },
+  {
+   "w": "We",
+   "s": 14.6,
+   "e": 14.82
+  },
+  {
+   "w": "wondered",
+   "s": 14.82,
+   "e": 15.14
+  },
+  {
+   "w": "whether",
+   "s": 15.14,
+   "e": 15.46
+  },
+  {
+   "w": "adding",
+   "s": 15.46,
+   "e": 15.82
+  },
+  {
+   "w": "additional",
+   "s": 15.82,
+   "e": 16.2
+  },
+  {
+   "w": "information",
+   "s": 16.2,
+   "e": 16.76
+  },
+  {
+   "w": "from",
+   "s": 16.76,
+   "e": 17.08
+  },
+  {
+   "w": "other",
+   "s": 17.08,
+   "e": 17.32
+  },
+  {
+   "w": "parts",
+   "s": 17.32,
+   "e": 17.5
+  },
+  {
+   "w": "of",
+   "s": 17.5,
+   "e": 17.66
+  },
+  {
+   "w": "the",
+   "s": 17.66,
+   "e": 17.7
+  },
+  {
+   "w": "body",
+   "s": 17.7,
+   "e": 17.98
+  },
+  {
+   "w": "could",
+   "s": 17.98,
+   "e": 18.38
+  },
+  {
+   "w": "improve",
+   "s": 18.38,
+   "e": 18.94
+  },
+  {
+   "w": "detection,",
+   "s": 18.94,
+   "e": 19.48
+  },
+  {
+   "w": "especially",
+   "s": 19.98,
+   "e": 20.44
+  },
+  {
+   "w": "when",
+   "s": 20.44,
+   "e": 20.8
+  },
+  {
+   "w": "brain",
+   "s": 20.8,
+   "e": 20.96
+  },
+  {
+   "w": "activity",
+   "s": 20.96,
+   "e": 21.32
+  },
+  {
+   "w": "alone",
+   "s": 21.32,
+   "e": 21.66
+  },
+  {
+   "w": "wasn't",
+   "s": 21.66,
+   "e": 22.08
+  },
+  {
+   "w": "enough.",
+   "s": 22.08,
+   "e": 22.4
+  }
+ ]
+}

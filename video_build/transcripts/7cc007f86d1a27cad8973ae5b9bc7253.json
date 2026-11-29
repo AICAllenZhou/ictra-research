@@ -1,0 +1,167 @@
+{
+ "file": "7cc007f86d1a27cad8973ae5b9bc7253.mp4",
+ "duration": 11.5403125,
+ "text": "Here's our hardware prototype in action. As someone clenches their fists, the muscle activity appears on screen in real time. This is a live recording from our physical setup, not a simulation.",
+ "words": [
+  {
+   "w": "Here's",
+   "s": 1.36,
+   "e": 1.84
+  },
+  {
+   "w": "our",
+   "s": 1.84,
+   "e": 1.96
+  },
+  {
+   "w": "hardware",
+   "s": 1.96,
+   "e": 2.2
+  },
+  {
+   "w": "prototype",
+   "s": 2.2,
+   "e": 2.56
+  },
+  {
+   "w": "in",
+   "s": 2.56,
+   "e": 2.78
+  },
+  {
+   "w": "action.",
+   "s": 2.78,
+   "e": 3.06
+  },
+  {
+   "w": "As",
+   "s": 3.44,
+   "e": 3.52
+  },
+  {
+   "w": "someone",
+   "s": 3.52,
+   "e": 3.8
+  },
+  {
+   "w": "clenches",
+   "s": 3.8,
+   "e": 4.06
+  },
+  {
+   "w": "their",
+   "s": 4.06,
+   "e": 4.26
+  },
+  {
+   "w": "fists,",
+   "s": 4.26,
+   "e": 4.48
+  },
+  {
+   "w": "the",
+   "s": 4.86,
+   "e": 4.86
+  },
+  {
+   "w": "muscle",
+   "s": 4.86,
+   "e": 5.04
+  },
+  {
+   "w": "activity",
+   "s": 5.04,
+   "e": 5.46
+  },
+  {
+   "w": "appears",
+   "s": 5.46,
+   "e": 5.86
+  },
+  {
+   "w": "on",
+   "s": 5.86,
+   "e": 6.04
+  },
+  {
+   "w": "screen",
+   "s": 6.04,
+   "e": 6.3
+  },
+  {
+   "w": "in",
+   "s": 6.3,
+   "e": 6.52
+  },
+  {
+   "w": "real",
+   "s": 6.52,
+   "e": 6.68
+  },
+  {
+   "w": "time.",
+   "s": 6.68,
+   "e": 7.0
+  },
+  {
+   "w": "This",
+   "s": 7.5,
+   "e": 7.64
+  },
+  {
+   "w": "is",
+   "s": 7.64,
+   "e": 7.76
+  },
+  {
+   "w": "a",
+   "s": 7.76,
+   "e": 7.9
+  },
+  {
+   "w": "live",
+   "s": 7.9,
+   "e": 8.04
+  },
+  {
+   "w": "recording",
+   "s": 8.04,
+   "e": 8.34
+  },
+  {
+   "w": "from",
+   "s": 8.34,
+   "e": 8.58
+  },
+  {
+   "w": "our",
+   "s": 8.58,
+   "e": 8.7
+  },
+  {
+   "w": "physical",
+   "s": 8.7,
+   "e": 8.92
+  },
+  {
+   "w": "setup,",
+   "s": 8.92,
+   "e": 9.3
+  },
+  {
+   "w": "not",
+   "s": 9.6,
+   "e": 9.72
+  },
+  {
+   "w": "a",
+   "s": 9.72,
+   "e": 9.84
+  },
+  {
+   "w": "simulation.",
+   "s": 9.84,
+   "e": 10.16
+  }
+ ]
+}

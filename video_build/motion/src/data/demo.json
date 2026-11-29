@@ -1,0 +1,1218 @@
+{
+ "fps": 30,
+ "frames": 5955,
+ "audio": "demo_audio.wav",
+ "segments": [
+  {
+   "name": "D1",
+   "who": "Tiffany",
+   "kind": "real",
+   "start": 0,
+   "dur": 277,
+   "clip": "7cc007f86d1a27cad8973ae5b9bc7253.mp4",
+   "pieces": [
+    [
+     1.18,
+     10.41
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "vid": "hardware.mp4",
+     "ss": 1.0
+    }
+   ]
+  },
+  {
+   "name": "D2",
+   "who": "Carina",
+   "kind": "real",
+   "start": 277,
+   "dur": 501,
+   "clip": "c4961_carina_hardware_retake.mp4",
+   "pieces": [
+    [
+     0.45,
+     16.55
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "vid": "hardware.mp4",
+     "ss": 10.5
+    },
+    {
+     "t": 5.56,
+     "vid": "hardware.mp4",
+     "ss": 10.5
+    },
+    {
+     "t": 10.8,
+     "vid": "hardware.mp4",
+     "ss": 10.5
+    }
+   ]
+  },
+  {
+   "name": "D3",
+   "who": "Helena",
+   "kind": "real",
+   "start": 778,
+   "dur": 827,
+   "clip": "c9a9fcea65a121f869ac7ec3afe0f188_raw.mp4",
+   "pieces": [
+    [
+     1.48,
+     29.05
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 6.85
+    },
+    {
+     "t": 12.67
+    },
+    {
+     "t": 21.47
+    }
+   ]
+  },
+  {
+   "name": "D4",
+   "who": "Carina",
+   "kind": "real",
+   "start": 1605,
+   "dur": 441,
+   "clip": "e86313e3d5db622a954403b4bf109426.mp4",
+   "pieces": [
+    [
+     0.75,
+     15.45
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "vid": "replay_causal_sub-070_run-12_6x.mp4",
+     "ss": 23.5,
+     "freeze": 999.0
+    }
+   ]
+  },
+  {
+   "name": "D4B",
+   "who": "Carina",
+   "kind": "real",
+   "start": 2046,
+   "dur": 191,
+   "clip": "c4964_carina_replay_retake.mp4",
+   "pieces": [
+    [
+     0.55,
+     4.9
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "vid": "replay_causal_sub-070_run-12_6x.mp4",
+     "ss": 38.2,
+     "freeze": 4.65
+    }
+   ]
+  },
+  {
+   "name": "D5",
+   "who": "Constance",
+   "kind": "real",
+   "start": 2237,
+   "dur": 588,
+   "clip": "caf65b6b1aa0a82e665e75be2eff4706.mp4",
+   "pieces": [
+    [
+     0.0,
+     7.3
+    ],
+    [
+     10.3,
+     22.59
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 7.15
+    },
+    {
+     "t": 14.93
+    }
+   ]
+  },
+  {
+   "name": "D6",
+   "who": "Helena",
+   "kind": "real",
+   "start": 2825,
+   "dur": 384,
+   "clip": "c436f67723a005cf8d20c65e084feea3_raw.mp4",
+   "pieces": [
+    [
+     1.12,
+     13.91
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 7.71
+    },
+    {
+     "t": 9.85
+    }
+   ]
+  },
+  {
+   "name": "D7",
+   "who": "Constance",
+   "kind": "real",
+   "start": 3209,
+   "dur": 592,
+   "clip": "e14fc95a3298cbed5192bc293890649d.mp4",
+   "pieces": [
+    [
+     0.0,
+     19.73
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 4.89
+    },
+    {
+     "t": 9.29
+    },
+    {
+     "t": 14.91
+    }
+   ]
+  },
+  {
+   "name": "D8",
+   "who": "Helena",
+   "kind": "real",
+   "start": 3801,
+   "dur": 489,
+   "clip": "fcd85b59533083453527cb6da914f99f_raw.mp4",
+   "pieces": [
+    [
+     0.56,
+     16.85
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 3.35
+    },
+    {
+     "t": 10.17
+    }
+   ]
+  },
+  {
+   "name": "D9",
+   "who": "Tiffany",
+   "kind": "real",
+   "start": 4290,
+   "dur": 321,
+   "clip": "5ba1f401532f3f1b7c59f5d69de15c92.mp4",
+   "pieces": [
+    [
+     1.02,
+     3.98
+    ],
+    [
+     7.1,
+     14.83
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 3.03
+    },
+    {
+     "t": 6.33
+    }
+   ]
+  },
+  {
+   "name": "OWN",
+   "who": null,
+   "kind": "vo",
+   "start": 4611,
+   "dur": 388,
+   "clip": null,
+   "pieces": [],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 2.476
+    },
+    {
+     "t": 7.48
+    },
+    {
+     "t": 9.129
+    },
+    {
+     "t": 10.882
+    }
+   ]
+  },
+  {
+   "name": "DZ",
+   "who": null,
+   "kind": "vo",
+   "start": 4999,
+   "dur": 866,
+   "clip": null,
+   "pieces": [],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 12.322
+    },
+    {
+     "t": 20.82
+    },
+    {
+     "t": 25.406
+    }
+   ]
+  },
+  {
+   "name": "END",
+   "who": null,
+   "kind": "vo",
+   "start": 5865,
+   "dur": 90,
+   "clip": null,
+   "pieces": [],
+   "steps": [
+    {
+     "t": 0.0
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.18,
+   "e": 2.0,
+   "text": "Here's our hardware prototype in action.",
+   "wt": [
+    0.18,
+    0.66,
+    0.78,
+    1.02,
+    1.38,
+    1.6
+   ]
+  },
+  {
+   "s": 2.26,
+   "e": 5.94,
+   "text": "As someone clenches their fists, the muscle activity appears on screen in real time.",
+   "wt": [
+    2.26,
+    2.34,
+    2.62,
+    2.88,
+    3.08,
+    3.68,
+    3.68,
+    3.86,
+    4.28,
+    4.68,
+    4.86,
+    5.12,
+    5.34,
+    5.5
+   ]
+  },
+  {
+   "s": 6.32,
+   "e": 8.24,
+   "text": "This is a live recording from our physical setup,",
+   "wt": [
+    6.32,
+    6.46,
+    6.58,
+    6.72,
+    6.86,
+    7.16,
+    7.4,
+    7.52,
+    7.74
+   ]
+  },
+  {
+   "s": 8.42,
+   "e": 9.21,
+   "text": "not a simulation.",
+   "wt": [
+    8.42,
+    8.54,
+    8.66
+   ]
+  },
+  {
+   "s": 9.403,
+   "e": 13.963,
+   "text": "We used an Arduino, a commercial signal-acquisition board, and clinical electrodes.",
+   "wt": [
+    9.403,
+    10.003,
+    10.303,
+    10.423,
+    10.703,
+    11.223,
+    11.523,
+    11.863,
+    12.483,
+    12.803,
+    13.003,
+    13.343
+   ]
+  },
+  {
+   "s": 14.403,
+   "e": 18.143,
+   "text": "We developed the firmware and software connecting these components, along with procedures",
+   "wt": [
+    14.403,
+    14.603,
+    14.943,
+    15.243,
+    15.523,
+    15.823,
+    16.063,
+    16.543,
+    16.863,
+    17.203,
+    17.643,
+    17.863
+   ]
+  },
+  {
+   "s": 18.163,
+   "e": 19.563,
+   "text": "to test the signal pathway.",
+   "wt": [
+    18.163,
+    18.463,
+    18.643,
+    18.783,
+    19.063
+   ]
+  },
+  {
+   "s": 20.183,
+   "e": 24.163,
+   "text": "The hardware demonstrates acquisition, while our detection results come from a separate",
+   "wt": [
+    20.183,
+    20.423,
+    20.783,
+    21.303,
+    21.983,
+    22.343,
+    22.523,
+    22.963,
+    23.323,
+    23.603,
+    23.763,
+    23.903
+   ]
+  },
+  {
+   "s": 24.183,
+   "e": 25.183,
+   "text": "clinical dataset.",
+   "wt": [
+    24.183,
+    24.523,
+    24.743
+   ]
+  },
+  {
+   "s": 26.113,
+   "e": 32.473,
+   "text": "For our model, we used over 11,600 hours of clinical recordings from 125 patients.",
+   "wt": [
+    26.113,
+    26.773,
+    26.893,
+    27.193,
+    27.473,
+    27.733,
+    28.033,
+    28.333,
+    29.033,
+    29.573,
+    29.793,
+    30.053,
+    30.573,
+    30.933,
+    31.573
+   ]
+  },
+  {
+   "s": 32.933,
+   "e": 35.953,
+   "text": "We divided the recordings into 4-second-long windows,",
+   "wt": [
+    32.933,
+    33.313,
+    33.573,
+    33.813,
+    34.233,
+    34.593,
+    34.833,
+    35.073,
+    35.333
+   ]
+  },
+  {
+   "s": 36.133,
+   "e": 37.793,
+   "text": "advancing every 2 seconds.",
+   "wt": [
+    36.133,
+    36.593,
+    37.033,
+    37.293
+   ]
+  },
+  {
+   "s": 38.313,
+   "e": 43.453,
+   "text": "Then, from each window, we extracted features describing the signals and combined them",
+   "wt": [
+    38.313,
+    38.753,
+    39.053,
+    39.233,
+    39.733,
+    39.833,
+    40.233,
+    40.793,
+    41.333,
+    41.573,
+    41.893,
+    42.833,
+    43.253
+   ]
+  },
+  {
+   "s": 43.473,
+   "e": 46.313,
+   "text": "into a classifier that estimates seizure probability.",
+   "wt": [
+    43.473,
+    43.773,
+    43.953,
+    44.593,
+    44.813,
+    45.233,
+    45.653
+   ]
+  },
+  {
+   "s": 47.553,
+   "e": 53.373,
+   "text": "For an alert, it requires at least 3 of the 5 most recent predictions to exceed our threshold.",
+   "wt": [
+    47.553,
+    47.893,
+    48.013,
+    48.593,
+    48.793,
+    49.173,
+    49.533,
+    49.693,
+    50.053,
+    50.313,
+    50.473,
+    50.773,
+    51.093,
+    51.473,
+    51.893,
+    52.233,
+    52.613,
+    52.873
+   ]
+  },
+  {
+   "s": 53.65,
+   "e": 56.73,
+   "text": "Here's an example from a patient who wasn't included in training.",
+   "wt": [
+    53.65,
+    54.17,
+    54.31,
+    54.65,
+    54.91,
+    55.05,
+    55.27,
+    55.53,
+    55.73,
+    56.07,
+    56.31
+   ]
+  },
+  {
+   "s": 57.33,
+   "e": 61.51,
+   "text": "The seizure began at the point marked zero, based on a clinician's annotation that the",
+   "wt": [
+    57.33,
+    57.39,
+    57.61,
+    58.09,
+    58.27,
+    58.39,
+    58.59,
+    58.83,
+    59.57,
+    59.83,
+    60.01,
+    60.13,
+    60.67,
+    61.07,
+    61.41
+   ]
+  },
+  {
+   "s": 61.53,
+   "e": 62.53,
+   "text": "model doesn't see.",
+   "wt": [
+    61.53,
+    61.73,
+    62.09
+   ]
+  },
+  {
+   "s": 62.95,
+   "e": 66.01,
+   "text": "As it progresses, we can observe changes in brain activity,",
+   "wt": [
+    62.95,
+    63.19,
+    63.33,
+    63.89,
+    64.11,
+    64.23,
+    64.51,
+    64.85,
+    65.21,
+    65.39
+   ]
+  },
+  {
+   "s": 66.37,
+   "e": 68.05,
+   "text": "heart activity, and muscle activity.",
+   "wt": [
+    66.37,
+    66.49,
+    67.15,
+    67.25,
+    67.45
+   ]
+  },
+  {
+   "s": 68.2,
+   "e": 72.35,
+   "text": "The system then triggers an alert 28 seconds after the seizure begins.",
+   "wt": [
+    68.2,
+    68.73,
+    69.07,
+    69.31,
+    69.67,
+    69.89,
+    70.13,
+    70.59,
+    70.99,
+    71.39,
+    71.61,
+    71.87
+   ]
+  },
+  {
+   "s": 74.567,
+   "e": 77.727,
+   "text": "But not every seizure produces such a clear pattern.",
+   "wt": [
+    74.567,
+    75.167,
+    75.367,
+    75.707,
+    75.987,
+    76.587,
+    76.847,
+    77.007,
+    77.207
+   ]
+  },
+  {
+   "s": 78.047,
+   "e": 81.667,
+   "text": "Let's take a look at this 34-second focal seizure without convulsions.",
+   "wt": [
+    78.047,
+    78.227,
+    78.347,
+    78.507,
+    78.587,
+    78.747,
+    78.927,
+    79.387,
+    79.767,
+    80.127,
+    80.547,
+    80.927
+   ]
+  },
+  {
+   "s": 81.867,
+   "e": 86.327,
+   "text": "But our alert threshold is 0.989, so it doesn't trigger an alert.",
+   "wt": [
+    81.867,
+    82.007,
+    82.167,
+    82.467,
+    82.947,
+    83.207,
+    84.607,
+    84.947,
+    85.087,
+    85.467,
+    85.747,
+    85.927
+   ]
+  },
+  {
+   "s": 86.787,
+   "e": 89.147,
+   "text": "This is one of the trade-offs that we are investigating.",
+   "wt": [
+    86.787,
+    87.047,
+    87.187,
+    87.327,
+    87.427,
+    87.567,
+    87.987,
+    88.227,
+    88.367,
+    88.447
+   ]
+  },
+  {
+   "s": 89.647,
+   "e": 92.247,
+   "text": "Although lowering the threshold might catch more seizures,",
+   "wt": [
+    89.647,
+    89.887,
+    90.247,
+    90.387,
+    90.947,
+    91.247,
+    91.507,
+    91.747
+   ]
+  },
+  {
+   "s": 92.287,
+   "e": 94.027,
+   "text": "it could also increase false alarms.",
+   "wt": [
+    92.287,
+    92.447,
+    92.567,
+    92.827,
+    93.227,
+    93.567
+   ]
+  },
+  {
+   "s": 94.347,
+   "e": 99.207,
+   "text": "Developing our final model involved 6 versions, 780 model fits,",
+   "wt": [
+    94.347,
+    95.027,
+    95.147,
+    95.387,
+    95.667,
+    96.047,
+    96.647,
+    97.547,
+    98.387,
+    98.787
+   ]
+  },
+  {
+   "s": 99.507,
+   "e": 101.387,
+   "text": "and 57 hours of training.",
+   "wt": [
+    99.507,
+    99.587,
+    100.247,
+    100.747,
+    100.967
+   ]
+  },
+  {
+   "s": 102.027,
+   "e": 106.827,
+   "text": "We changed one variable at a time, documenting what we expected and what actually happened.",
+   "wt": [
+    102.027,
+    102.267,
+    102.567,
+    102.867,
+    103.207,
+    103.427,
+    103.567,
+    104.167,
+    104.547,
+    104.927,
+    105.047,
+    105.447,
+    105.827,
+    106.027,
+    106.347
+   ]
+  },
+  {
+   "s": 106.967,
+   "e": 111.907,
+   "text": "For example, one version improved our F1 score and reduced false alarms,",
+   "wt": [
+    106.967,
+    107.587,
+    108.427,
+    108.667,
+    109.047,
+    109.527,
+    109.707,
+    110.067,
+    110.427,
+    110.687,
+    111.027,
+    111.307
+   ]
+  },
+  {
+   "s": 112.007,
+   "e": 115.747,
+   "text": "but it also lowered sensitivity, which means that more seizures were missed.",
+   "wt": [
+    112.007,
+    112.287,
+    112.407,
+    112.687,
+    113.067,
+    113.967,
+    114.067,
+    114.267,
+    114.507,
+    114.747,
+    115.027,
+    115.347
+   ]
+  },
+  {
+   "s": 116.407,
+   "e": 118.707,
+   "text": "Because detecting seizures was our main priority,",
+   "wt": [
+    116.407,
+    116.607,
+    117.087,
+    117.407,
+    117.667,
+    117.827,
+    118.027
+   ]
+  },
+  {
+   "s": 118.867,
+   "e": 121.687,
+   "text": "we rejected that version despite its improvements elsewhere.",
+   "wt": [
+    118.867,
+    119.087,
+    119.427,
+    119.707,
+    120.007,
+    120.367,
+    120.587,
+    121.007
+   ]
+  },
+  {
+   "s": 122.027,
+   "e": 126.567,
+   "text": "We also corrected an error in our threshold-search procedure and repeated the evaluation.",
+   "wt": [
+    122.027,
+    122.187,
+    122.447,
+    122.847,
+    123.127,
+    123.327,
+    123.647,
+    123.807,
+    124.187,
+    124.547,
+    125.047,
+    125.347,
+    125.707,
+    125.907
+   ]
+  },
+  {
+   "s": 126.88,
+   "e": 129.62,
+   "text": "We also designed a caregiver app prototype.",
+   "wt": [
+    126.88,
+    127.5,
+    127.76,
+    128.16,
+    128.36,
+    128.78,
+    129.04
+   ]
+  },
+  {
+   "s": 130.2,
+   "e": 135.06,
+   "text": "It displays the signals and alerts, allowing caregivers to acknowledge an alert or report",
+   "wt": [
+    130.2,
+    130.22,
+    130.54,
+    130.78,
+    131.08,
+    131.36,
+    132.28,
+    132.62,
+    133.04,
+    133.44,
+    133.76,
+    134.0,
+    134.28,
+    134.76
+   ]
+  },
+  {
+   "s": 135.08,
+   "e": 136.08,
+   "text": "it when it's incorrect.",
+   "wt": [
+    135.08,
+    135.22,
+    135.34,
+    135.52
+   ]
+  },
+  {
+   "s": 137.02,
+   "e": 141.62,
+   "text": "We would also want the interface to make it clear that no alert doesn't necessarily mean",
+   "wt": [
+    137.02,
+    137.18,
+    137.32,
+    137.56,
+    137.74,
+    137.92,
+    138.22,
+    138.52,
+    138.64,
+    138.86,
+    139.02,
+    139.56,
+    139.8,
+    140.16,
+    140.78,
+    141.18
+   ]
+  },
+  {
+   "s": 141.64,
+   "e": 142.86,
+   "text": "no seizure occurred.",
+   "wt": [
+    141.64,
+    142.06,
+    142.3
+   ]
+  },
+  {
+   "s": 143.18,
+   "e": 145.82,
+   "text": "Making the system work causally reduced F1 by seven points.",
+   "wt": [
+    143.18,
+    143.432,
+    143.684,
+    143.936,
+    144.188,
+    144.44,
+    144.692,
+    144.944,
+    145.196,
+    145.448
+   ]
+  },
+  {
+   "s": 146.18,
+   "e": 148.8,
+   "text": "These limitations are documented alongside our results.",
+   "wt": [
+    146.18,
+    146.34,
+    146.66,
+    147.1,
+    147.56,
+    147.96,
+    148.32
+   ]
+  },
+  {
+   "s": 149.48,
+   "e": 153.02,
+   "text": "We've published our methods and findings so that others can examine our work and build",
+   "wt": [
+    149.48,
+    149.66,
+    149.94,
+    150.16,
+    150.5,
+    150.74,
+    151.08,
+    151.36,
+    151.5,
+    151.68,
+    151.88,
+    152.2,
+    152.44,
+    152.66,
+    152.88
+   ]
+  },
+  {
+   "s": 153.04,
+   "e": 153.67,
+   "text": "on it.",
+   "wt": [
+    153.04,
+    153.24
+   ]
+  },
+  {
+   "s": 153.9,
+   "e": 156.306,
+   "text": "The data came from SeizeIT2.",
+   "wt": [
+    153.9,
+    154.109,
+    154.422,
+    154.748,
+    155.073,
+    155.781
+   ]
+  },
+  {
+   "s": 156.326,
+   "e": 160.08,
+   "text": "Our finding: extra signals mostly cut false alarms.",
+   "wt": [
+    156.326,
+    156.652,
+    157.569,
+    157.952,
+    158.428,
+    158.788,
+    159.043,
+    159.345
+   ]
+  },
+  {
+   "s": 160.402,
+   "e": 164.712,
+   "text": "Our part: a test registered in advance, models checked against hand-written rules,",
+   "wt": [
+    160.402,
+    160.703,
+    161.33,
+    161.481,
+    161.795,
+    162.306,
+    162.433,
+    162.979,
+    163.374,
+    163.629,
+    163.954,
+    164.43
+   ]
+  },
+  {
+   "s": 164.732,
+   "e": 166.419,
+   "text": "and a real-time pipeline.",
+   "wt": [
+    164.732,
+    164.848,
+    164.929,
+    165.405
+   ]
+  },
+  {
+   "s": 166.833,
+   "e": 172.456,
+   "text": "On 29 unseen patients, ICTRA caught 18 of 22 convulsive seizures,",
+   "wt": [
+    166.833,
+    167.181,
+    167.75,
+    168.249,
+    168.876,
+    169.573,
+    169.921,
+    170.49,
+    170.618,
+    171.222,
+    171.721
+   ]
+  },
+  {
+   "s": 172.545,
+   "e": 178.9,
+   "text": "but only 29 of 181 seizures overall, with about one false alarm every four days.",
+   "wt": [
+    172.545,
+    172.742,
+    173.021,
+    173.66,
+    173.799,
+    174.809,
+    175.285,
+    175.912,
+    176.133,
+    176.504,
+    176.794,
+    177.108,
+    177.712,
+    178.037,
+    178.292
+   ]
+  },
+  {
+   "s": 179.105,
+   "e": 182.905,
+   "text": "A detector published for this same wearable catches most seizures,",
+   "wt": [
+    179.105,
+    179.244,
+    179.778,
+    180.266,
+    180.428,
+    180.591,
+    180.893,
+    181.345,
+    181.787,
+    182.1
+   ]
+  },
+  {
+   "s": 183.168,
+   "e": 187.282,
+   "text": "but on its own raises about 149 false alarms a day.",
+   "wt": [
+    183.168,
+    183.366,
+    183.482,
+    183.667,
+    184.12,
+    184.527,
+    184.782,
+    185.815,
+    186.117,
+    186.535,
+    186.628
+   ]
+  },
+  {
+   "s": 187.603,
+   "e": 192.135,
+   "text": "Different patient sets, signals and scoring: not a head-to-head test.",
+   "wt": [
+    187.603,
+    187.998,
+    188.428,
+    189.113,
+    189.647,
+    189.774,
+    190.575,
+    190.877,
+    190.959,
+    191.458
+   ]
+  },
+  {
+   "s": 192.189,
+   "e": 194.771,
+   "text": "Next: catching more seizure types.",
+   "wt": [
+    192.189,
+    192.932,
+    193.362,
+    193.571,
+    193.966
+   ]
+  }
+ ]
+}

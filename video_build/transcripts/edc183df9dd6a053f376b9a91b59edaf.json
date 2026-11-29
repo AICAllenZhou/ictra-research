@@ -1,0 +1,92 @@
+{
+ "file": "edc183df9dd6a053f376b9a91b59edaf.mp4",
+ "duration": 7.2746875,
+ "text": "regarding citric detection. So my grandfather has been struggling with epilepsy, found the epilepsy drug has three...",
+ "words": [
+  {
+   "w": "regarding",
+   "s": 0.0,
+   "e": 0.6
+  },
+  {
+   "w": "citric",
+   "s": 0.6,
+   "e": 1.08
+  },
+  {
+   "w": "detection.",
+   "s": 1.08,
+   "e": 1.64
+  },
+  {
+   "w": "So",
+   "s": 2.2,
+   "e": 2.24
+  },
+  {
+   "w": "my",
+   "s": 2.24,
+   "e": 2.46
+  },
+  {
+   "w": "grandfather",
+   "s": 2.46,
+   "e": 2.92
+  },
+  {
+   "w": "has",
+   "s": 2.92,
+   "e": 3.22
+  },
+  {
+   "w": "been",
+   "s": 3.22,
+   "e": 3.4
+  },
+  {
+   "w": "struggling",
+   "s": 3.4,
+   "e": 3.88
+  },
+  {
+   "w": "with",
+   "s": 3.88,
+   "e": 4.24
+  },
+  {
+   "w": "epilepsy,",
+   "s": 4.24,
+   "e": 4.86
+  },
+  {
+   "w": "found",
+   "s": 5.2,
+   "e": 5.38
+  },
+  {
+   "w": "the",
+   "s": 5.38,
+   "e": 5.58
+  },
+  {
+   "w": "epilepsy",
+   "s": 5.58,
+   "e": 6.0
+  },
+  {
+   "w": "drug",
+   "s": 6.0,
+   "e": 6.26
+  },
+  {
+   "w": "has",
+   "s": 6.26,
+   "e": 6.58
+  },
+  {
+   "w": "three...",
+   "s": 6.58,
+   "e": 7.14
+  }
+ ]
+}

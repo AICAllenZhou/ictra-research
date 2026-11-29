@@ -1,0 +1,1145 @@
+{
+ "fps": 30,
+ "frames": 5618,
+ "audio": "presentation_audio.wav",
+ "segments": [
+  {
+   "name": "P0",
+   "who": null,
+   "kind": "vo",
+   "start": 0,
+   "dur": 255,
+   "clip": null,
+   "pieces": [],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 3.045
+    },
+    {
+     "t": 4.891
+    }
+   ]
+  },
+  {
+   "name": "P0B",
+   "who": null,
+   "kind": "real",
+   "start": 255,
+   "dur": 231,
+   "clip": "opening.mp4",
+   "pieces": [
+    [
+     0.0,
+     6.7
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "name": "P1",
+   "who": "Constance",
+   "kind": "real",
+   "start": 486,
+   "dur": 668,
+   "clip": "c6b8ceab20e1414048e8aba302fbb64a.mp4",
+   "pieces": [
+    [
+     0.0,
+     22.27
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 9.71
+    },
+    {
+     "t": 14.65
+    }
+   ]
+  },
+  {
+   "name": "P2",
+   "who": "Tiffany",
+   "kind": "real",
+   "start": 1154,
+   "dur": 426,
+   "clip": "279e316309d3e5e67ca4b79a4fea9975.mp4",
+   "pieces": [
+    [
+     0.78,
+     14.99
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 5.37
+    },
+    {
+     "t": 9.87
+    }
+   ]
+  },
+  {
+   "name": "P3",
+   "who": "Helena",
+   "kind": "real",
+   "start": 1580,
+   "dur": 611,
+   "clip": "0ff39f58019b5d062cbfee98ea1100e4.mp4",
+   "pieces": [
+    [
+     2.28,
+     22.65
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 6.33
+    },
+    {
+     "t": 12.17
+    }
+   ]
+  },
+  {
+   "name": "P4",
+   "who": "Carina",
+   "kind": "real",
+   "start": 2191,
+   "dur": 584,
+   "clip": "2c5afc67f298787dd2cff1eb33dda58d.mp4",
+   "pieces": [
+    [
+     0.58,
+     20.05
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 7.23
+    },
+    {
+     "t": 14.57
+    }
+   ]
+  },
+  {
+   "name": "P4B",
+   "who": "Carina",
+   "kind": "real",
+   "start": 2775,
+   "dur": 242,
+   "clip": "c4939_carina_fusion_retake.mp4",
+   "pieces": [
+    [
+     0.55,
+     6.1
+    ]
+   ],
+   "steps": [
+    {
+     "t": -3.0
+    },
+    {
+     "t": -3.0
+    },
+    {
+     "t": 0.0
+    },
+    {
+     "t": 0.0
+    }
+   ]
+  },
+  {
+   "name": "P5",
+   "who": "Tiffany",
+   "kind": "real",
+   "start": 3017,
+   "dur": 610,
+   "clip": "8f51ef90fc34ccc5d78397755cf34934.mp4",
+   "pieces": [
+    [
+     0.76,
+     19.59
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 3.37
+    },
+    {
+     "t": 7.83
+    },
+    {
+     "t": 12.63
+    }
+   ]
+  },
+  {
+   "name": "P6",
+   "who": "Carina",
+   "kind": "real",
+   "start": 3627,
+   "dur": 546,
+   "clip": "33c1d12760abc211f35070e7c5d3adbd.mp4",
+   "pieces": [
+    [
+     0.0,
+     18.19
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 5.73
+    },
+    {
+     "t": 11.85
+    }
+   ]
+  },
+  {
+   "name": "P7",
+   "who": "Tiffany",
+   "kind": "real",
+   "start": 4173,
+   "dur": 601,
+   "clip": "7b1be030a8b6c6ff7d67a92a1f59feb3.mp4",
+   "pieces": [
+    [
+     0.0,
+     6.12
+    ],
+    [
+     6.5,
+     16.12
+    ],
+    [
+     21.92,
+     26.2
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0
+    },
+    {
+     "t": 9.99
+    },
+    {
+     "t": 15.91
+    }
+   ]
+  },
+  {
+   "name": "P8",
+   "who": "Constance",
+   "kind": "real",
+   "start": 4774,
+   "dur": 769,
+   "clip": "72d3114e817d1f33a2d9bcfca479eac5.mp4",
+   "pieces": [
+    [
+     0.0,
+     25.63
+    ]
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "vid": "intro.mp4",
+     "ss": 0.0
+    },
+    {
+     "t": 3.85
+    },
+    {
+     "t": 10.77
+    },
+    {
+     "t": 17.87
+    }
+   ]
+  },
+  {
+   "name": "NEXT",
+   "who": null,
+   "kind": "vo",
+   "start": 5543,
+   "dur": 75,
+   "clip": null,
+   "pieces": [],
+   "steps": [
+    {
+     "t": 0.0
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "s": 0.2,
+   "e": 2.932,
+   "text": "Every four minutes, epilepsy takes a life.",
+   "wt": [
+    0.2,
+    0.618,
+    0.85,
+    1.303,
+    2.023,
+    2.348,
+    2.441
+   ]
+  },
+  {
+   "s": 3.195,
+   "e": 5.021,
+   "text": "We took that problem to Parliament Hill.",
+   "wt": [
+    3.195,
+    3.335,
+    3.509,
+    3.671,
+    4.043,
+    4.147,
+    4.565
+   ]
+  },
+  {
+   "s": 5.041,
+   "e": 7.054,
+   "text": "This is what we built: ICTRA.",
+   "wt": [
+    5.041,
+    5.285,
+    5.401,
+    5.552,
+    5.692,
+    6.168
+   ]
+  },
+  {
+   "s": 8.5,
+   "e": 10.54,
+   "text": "Hello, we're ICTRA.",
+   "wt": [
+    8.5,
+    9.68,
+    9.98
+   ]
+  },
+  {
+   "s": 11.36,
+   "e": 15.26,
+   "text": "My name is Tiffany, I'm Helena, I'm Carina, and I'm Constance.",
+   "wt": [
+    11.36,
+    11.6,
+    11.74,
+    11.9,
+    12.46,
+    12.76,
+    13.56,
+    13.7,
+    14.24,
+    14.32,
+    14.6
+   ]
+  },
+  {
+   "s": 16.2,
+   "e": 18.6,
+   "text": "My grandfather has epilepsy.",
+   "wt": [
+    16.2,
+    17.0,
+    17.46,
+    17.9
+   ]
+  },
+  {
+   "s": 19.04,
+   "e": 23.14,
+   "text": "What frightens my grandmother the most isn't necessarily the seizures that she witnesses,",
+   "wt": [
+    19.04,
+    19.22,
+    19.52,
+    19.8,
+    20.16,
+    20.42,
+    20.68,
+    21.06,
+    21.52,
+    21.84,
+    22.14,
+    22.44,
+    22.62
+   ]
+  },
+  {
+   "s": 23.38,
+   "e": 25.38,
+   "text": "but more so the ones that she isn't there for.",
+   "wt": [
+    23.38,
+    23.52,
+    23.7,
+    23.86,
+    23.98,
+    24.16,
+    24.4,
+    24.54,
+    24.78,
+    24.94
+   ]
+  },
+  {
+   "s": 26.06,
+   "e": 30.46,
+   "text": "More than half of seizures go unnoticed, especially those that occur during sleep.",
+   "wt": [
+    26.06,
+    26.28,
+    26.44,
+    26.66,
+    26.82,
+    27.12,
+    27.5,
+    28.4,
+    28.78,
+    29.2,
+    29.44,
+    29.74,
+    30.02
+   ]
+  },
+  {
+   "s": 31.0,
+   "e": 35.32,
+   "text": "Without an accurate record, doctors may struggle to understand how frequently their patients",
+   "wt": [
+    31.0,
+    31.26,
+    31.42,
+    31.76,
+    32.66,
+    32.86,
+    33.1,
+    33.36,
+    33.6,
+    33.92,
+    34.26,
+    34.66,
+    34.96
+   ]
+  },
+  {
+   "s": 35.34,
+   "e": 38.34,
+   "text": "experience seizures and whether their treatments are working.",
+   "wt": [
+    35.34,
+    35.8,
+    36.32,
+    36.9,
+    37.08,
+    37.32,
+    37.62,
+    37.92
+   ]
+  },
+  {
+   "s": 38.647,
+   "e": 42.587,
+   "text": "Unwitnessed nighttime convulsions are also a major risk factor in sudden unexpected death",
+   "wt": [
+    38.647,
+    39.167,
+    39.227,
+    39.847,
+    40.027,
+    40.327,
+    40.467,
+    40.727,
+    40.987,
+    41.347,
+    41.587,
+    41.787,
+    42.247
+   ]
+  },
+  {
+   "s": 42.607,
+   "e": 43.607,
+   "text": "in epilepsy.",
+   "wt": [
+    42.607,
+    42.847
+   ]
+  },
+  {
+   "s": 43.987,
+   "e": 47.467,
+   "text": "Yet in British Columbia, there's less than one monitoring bed per every thousand people",
+   "wt": [
+    43.987,
+    44.067,
+    44.247,
+    44.387,
+    44.747,
+    45.167,
+    45.307,
+    45.507,
+    45.727,
+    46.147,
+    46.407,
+    46.667,
+    46.887,
+    47.207
+   ]
+  },
+  {
+   "s": 47.487,
+   "e": 48.467,
+   "text": "who need one.",
+   "wt": [
+    47.487,
+    47.667,
+    47.827
+   ]
+  },
+  {
+   "s": 48.487,
+   "e": 52.547,
+   "text": "We wanted to explore how continuous monitoring could become more accessible outside hospitals.",
+   "wt": [
+    48.487,
+    48.687,
+    48.907,
+    49.047,
+    49.367,
+    49.587,
+    49.887,
+    50.427,
+    50.667,
+    50.947,
+    51.167,
+    51.547,
+    52.027
+   ]
+  },
+  {
+   "s": 52.847,
+   "e": 58.107,
+   "text": "We began with two EEG channels behind the ear, measuring the electrical activity in the",
+   "wt": [
+    52.847,
+    53.527,
+    53.847,
+    54.027,
+    54.267,
+    54.627,
+    54.987,
+    55.287,
+    55.447,
+    56.347,
+    56.807,
+    57.067,
+    57.427,
+    57.847,
+    58.047
+   ]
+  },
+  {
+   "s": 58.127,
+   "e": 59.127,
+   "text": "brain.",
+   "wt": [
+    58.127
+   ]
+  },
+  {
+   "s": 59.147,
+   "e": 61.507,
+   "text": "Our first model could recognize convulsive seizures,",
+   "wt": [
+    59.147,
+    59.407,
+    59.627,
+    59.987,
+    60.227,
+    60.587,
+    60.987
+   ]
+  },
+  {
+   "s": 61.927,
+   "e": 64.527,
+   "text": "but had trouble recognizing the other seizure types.",
+   "wt": [
+    61.927,
+    62.167,
+    62.347,
+    62.627,
+    63.207,
+    63.547,
+    63.787,
+    63.987
+   ]
+  },
+  {
+   "s": 64.987,
+   "e": 69.307,
+   "text": "We wondered whether adding additional information from other parts of the body could improve",
+   "wt": [
+    64.987,
+    65.207,
+    65.527,
+    65.847,
+    66.207,
+    66.587,
+    67.147,
+    67.467,
+    67.707,
+    67.887,
+    68.047,
+    68.087,
+    68.367,
+    68.767
+   ]
+  },
+  {
+   "s": 69.327,
+   "e": 72.907,
+   "text": "detection, especially when brain activity alone wasn't enough.",
+   "wt": [
+    69.327,
+    70.367,
+    70.827,
+    71.187,
+    71.347,
+    71.707,
+    72.047,
+    72.467
+   ]
+  },
+  {
+   "s": 73.213,
+   "e": 78.193,
+   "text": "We experimented with multimodal fusion, combining EEG with heart activity,",
+   "wt": [
+    73.213,
+    73.813,
+    74.413,
+    74.773,
+    75.393,
+    76.033,
+    76.473,
+    76.973,
+    77.393,
+    77.593
+   ]
+  },
+  {
+   "s": 78.433,
+   "e": 79.873,
+   "text": "muscle activity, and movement.",
+   "wt": [
+    78.433,
+    78.593,
+    79.293,
+    79.433
+   ]
+  },
+  {
+   "s": 80.413,
+   "e": 83.733,
+   "text": "Instead of programming specific rules for what a seizure should look like,",
+   "wt": [
+    80.413,
+    80.713,
+    80.873,
+    81.373,
+    81.753,
+    82.233,
+    82.473,
+    82.633,
+    82.733,
+    82.953,
+    83.173,
+    83.373
+   ]
+  },
+  {
+   "s": 83.873,
+   "e": 87.113,
+   "text": "we trained a classifier to recognize patterns across these signals.",
+   "wt": [
+    83.873,
+    84.093,
+    84.273,
+    84.453,
+    84.973,
+    85.153,
+    85.533,
+    85.993,
+    86.353,
+    86.673
+   ]
+  },
+  {
+   "s": 87.753,
+   "e": 92.333,
+   "text": "We compared different combinations under the same conditions to see what each signal contributed.",
+   "wt": [
+    87.753,
+    88.013,
+    88.293,
+    88.653,
+    89.273,
+    89.673,
+    89.873,
+    90.073,
+    90.533,
+    90.833,
+    91.013,
+    91.193,
+    91.413,
+    91.693
+   ]
+  },
+  {
+   "s": 92.5,
+   "e": 97.83,
+   "text": "With all four signals, false alarms dropped from 0.86 per day to 0.04.",
+   "wt": [
+    92.5,
+    92.89,
+    93.07,
+    93.31,
+    94.03,
+    94.11,
+    94.45,
+    94.75,
+    94.95,
+    95.81,
+    96.27,
+    96.49,
+    96.71
+   ]
+  },
+  {
+   "s": 100.747,
+   "e": 103.747,
+   "text": "One thing we learned was that more information isn't always better.",
+   "wt": [
+    100.747,
+    101.267,
+    101.407,
+    101.547,
+    101.727,
+    101.947,
+    102.107,
+    102.307,
+    102.727,
+    103.167,
+    103.327
+   ]
+  },
+  {
+   "s": 104.087,
+   "e": 108.267,
+   "text": "During convulsions, for example, movement data can interfere with cardiac recordings,",
+   "wt": [
+    104.087,
+    104.267,
+    104.887,
+    104.967,
+    105.967,
+    106.107,
+    106.387,
+    106.627,
+    107.067,
+    107.307,
+    107.627
+   ]
+  },
+  {
+   "s": 108.547,
+   "e": 112.907,
+   "text": "and wrist-based devices may struggle to recognize seizures without visible movement.",
+   "wt": [
+    108.547,
+    108.767,
+    109.147,
+    109.667,
+    109.987,
+    110.247,
+    110.527,
+    111.127,
+    111.527,
+    111.967,
+    112.327
+   ]
+  },
+  {
+   "s": 113.347,
+   "e": 116.067,
+   "text": "That made it important to test how the signals worked together,",
+   "wt": [
+    113.347,
+    113.567,
+    113.707,
+    113.827,
+    114.087,
+    114.387,
+    114.587,
+    114.947,
+    115.107,
+    115.347,
+    115.567
+   ]
+  },
+  {
+   "s": 116.267,
+   "e": 119.267,
+   "text": "rather than just assuming each additional sensor would improve the model.",
+   "wt": [
+    116.267,
+    116.527,
+    116.727,
+    116.867,
+    117.207,
+    117.507,
+    117.967,
+    118.287,
+    118.487,
+    118.747,
+    118.927
+   ]
+  },
+  {
+   "s": 120.9,
+   "e": 126.22,
+   "text": "We trained using recordings from 96 patients, dividing them into five groups for cross-validation.",
+   "wt": [
+    120.9,
+    121.72,
+    121.94,
+    122.22,
+    122.6,
+    122.9,
+    123.26,
+    123.9,
+    124.22,
+    124.44,
+    124.64,
+    124.88,
+    125.12,
+    125.3
+   ]
+  },
+  {
+   "s": 126.78,
+   "e": 130.34,
+   "text": "We kept each patient's recordings together so the model couldn't learn from one part of",
+   "wt": [
+    126.78,
+    126.94,
+    127.12,
+    127.34,
+    127.76,
+    128.1,
+    128.52,
+    128.8,
+    128.92,
+    129.12,
+    129.44,
+    129.62,
+    129.86,
+    130.06,
+    130.24
+   ]
+  },
+  {
+   "s": 130.36,
+   "e": 132.38,
+   "text": "someone's recording and then be tested on another.",
+   "wt": [
+    130.36,
+    130.62,
+    130.96,
+    131.24,
+    131.36,
+    131.48,
+    131.66,
+    131.94
+   ]
+  },
+  {
+   "s": 132.9,
+   "e": 135.74,
+   "text": "We also tuned the alert threshold using training data only,",
+   "wt": [
+    132.9,
+    133.12,
+    133.32,
+    133.56,
+    133.74,
+    133.98,
+    134.36,
+    134.68,
+    134.98,
+    135.26
+   ]
+  },
+  {
+   "s": 135.96,
+   "e": 138.96,
+   "text": "helping us make a fair comparison between signal combinations.",
+   "wt": [
+    135.96,
+    136.26,
+    136.46,
+    136.68,
+    136.94,
+    137.12,
+    137.64,
+    137.98,
+    138.28
+   ]
+  },
+  {
+   "s": 139.1,
+   "e": 142.8,
+   "text": "We then evaluated the system on 29 completely unseen patients.",
+   "wt": [
+    139.1,
+    139.46,
+    139.62,
+    139.96,
+    140.2,
+    140.58,
+    140.88,
+    141.34,
+    141.76,
+    142.1
+   ]
+  },
+  {
+   "s": 143.1,
+   "e": 147.6,
+   "text": "Before accessing the recordings, we registered our predictions and locked the testing",
+   "wt": [
+    143.1,
+    143.44,
+    143.74,
+    143.92,
+    144.96,
+    145.22,
+    145.8,
+    146.06,
+    146.52,
+    147.02,
+    147.2,
+    147.38
+   ]
+  },
+  {
+   "s": 147.62,
+   "e": 148.62,
+   "text": "procedures.",
+   "wt": [
+    147.62
+   ]
+  },
+  {
+   "s": 149.24,
+   "e": 154.66,
+   "text": "The model detected 77% of convulsive seizures with 0.23 false alarms per day.",
+   "wt": [
+    149.24,
+    149.52,
+    149.76,
+    150.1,
+    150.62,
+    151.06,
+    151.22,
+    151.66,
+    152.08,
+    152.56,
+    153.4,
+    153.7,
+    154.0,
+    154.3
+   ]
+  },
+  {
+   "s": 155.16,
+   "e": 158.88,
+   "text": "We also found that detecting non-convulsive seizures remains an important challenge.",
+   "wt": [
+    155.16,
+    155.44,
+    155.68,
+    155.88,
+    156.02,
+    156.44,
+    156.98,
+    157.44,
+    157.8,
+    157.96,
+    158.26
+   ]
+  },
+  {
+   "s": 159.133,
+   "e": 162.713,
+   "text": "ICTRA is still a research prototype and not a medical device.",
+   "wt": [
+    159.133,
+    159.873,
+    160.033,
+    160.313,
+    160.493,
+    160.773,
+    161.293,
+    161.533,
+    161.733,
+    161.873,
+    162.153
+   ]
+  },
+  {
+   "s": 163.133,
+   "e": 166.473,
+   "text": "And because missed seizures can give families a false sense of security,",
+   "wt": [
+    163.133,
+    163.173,
+    163.453,
+    163.713,
+    164.093,
+    164.413,
+    164.633,
+    165.013,
+    165.233,
+    165.433,
+    165.693,
+    165.833
+   ]
+  },
+  {
+   "s": 166.653,
+   "e": 169.493,
+   "text": "we're careful about what our results do and don't show.",
+   "wt": [
+    166.653,
+    166.853,
+    167.193,
+    167.453,
+    167.633,
+    167.753,
+    168.093,
+    168.513,
+    168.853,
+    169.053
+   ]
+  },
+  {
+   "s": 170.053,
+   "e": 174.693,
+   "text": "Our next steps include improving detection across different seizure types and testing",
+   "wt": [
+    170.053,
+    170.233,
+    170.473,
+    170.813,
+    171.293,
+    171.873,
+    172.313,
+    172.873,
+    173.233,
+    173.473,
+    173.933,
+    174.373
+   ]
+  },
+  {
+   "s": 174.713,
+   "e": 176.613,
+   "text": "the system on additional patient groups.",
+   "wt": [
+    174.713,
+    174.913,
+    175.193,
+    175.413,
+    175.753,
+    176.073
+   ]
+  },
+  {
+   "s": 177.153,
+   "e": 181.033,
+   "text": "For families like mine, the hope is that continuous monitoring could eventually provide",
+   "wt": [
+    177.153,
+    177.313,
+    177.673,
+    177.933,
+    178.353,
+    178.433,
+    178.593,
+    178.733,
+    178.893,
+    179.293,
+    179.853,
+    180.333,
+    180.613
+   ]
+  },
+  {
+   "s": 181.053,
+   "e": 184.633,
+   "text": "a more reliable picture of what happens between doctors' appointments.",
+   "wt": [
+    181.053,
+    181.253,
+    181.453,
+    181.913,
+    182.333,
+    182.613,
+    182.793,
+    183.173,
+    183.693,
+    184.313
+   ]
+  }
+ ]
+}
